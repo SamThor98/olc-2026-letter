@@ -1,0 +1,1761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Year-End Review, Public Edition | Old Logan Capital</title>
+    <meta name="description" content="Old Logan Capital 2026 year-end review, public edition: account returns, closed-trade percentages, and basis-point gaps versus benchmarks.">
+    <meta name="theme-color" content="#F5F1E8">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://oldlogancapital.com/assets/icons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://oldlogancapital.com/assets/icons/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #F5F1E8;
+            --cream-deep: #EAE3D5;
+            --paper: #FBF9F4;
+            --ink: #1A1A1A;
+            --ink-soft: #2E2C28;
+            --muted: #5C584F;
+            --forest: #1A3A2E;
+            --forest-soft: #264F3F;
+            --gold: #8C6E2F;
+            --line: #D9D1C2;
+            --line-strong: #BFB5A2;
+            --loss: #8C3D2F;
+            --page-max: 860px;
+            --measure: 66ch;
+        }
+
+        * { box-sizing: border-box; }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 78px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 17px;
+            line-height: 1.72;
+            font-optical-sizing: auto;
+            border-top: 4px solid var(--forest);
+        }
+        a {
+            color: var(--forest);
+            text-decoration: underline;
+            text-decoration-color: rgba(26, 58, 46, 0.35);
+            text-underline-offset: 3px;
+            transition: color 0.15s ease, text-decoration-color 0.15s ease;
+        }
+        a:hover {
+            color: var(--gold);
+            text-decoration-color: var(--gold);
+        }
+        :focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 3px;
+        }
+
+        .wrap {
+            max-width: var(--page-max);
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        .kicker {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 11.5px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            font-weight: 500;
+            color: var(--gold);
+        }
+        .num {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-variant-numeric: tabular-nums;
+        }
+        .muted { color: var(--muted); }
+        .gain-text { color: var(--forest); }
+        .loss-text { color: var(--loss); }
+
+        /* Top navigation */
+        nav.top {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(245, 241, 232, 0.95);
+            border-bottom: 1px solid var(--line);
+            backdrop-filter: blur(8px);
+        }
+        nav.top .wrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            min-height: 60px;
+        }
+        .brand {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 17.5px;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: var(--forest);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .brand:hover { color: var(--forest); text-decoration: none; }
+        .brand span {
+            display: block;
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 10px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--muted);
+            line-height: 1.2;
+            margin-top: 1px;
+        }
+        .top-links {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .top-links a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--ink-soft);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .top-links a:hover {
+            color: var(--forest);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* Editorial typography */
+        h1, h2, h3, h4 {
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 500;
+            color: var(--ink);
+            letter-spacing: -0.025em;
+            line-height: 1.15;
+        }
+        h1 {
+            font-size: clamp(34px, 4.8vw, 52px);
+            letter-spacing: -0.03em;
+            margin: 14px 0 14px;
+            color: var(--forest);
+        }
+        h2 {
+            font-size: clamp(26px, 3vw, 34px);
+            margin: 8px 0 22px;
+        }
+        h3 {
+            font-size: 21px;
+            margin: 34px 0 10px;
+            color: var(--forest);
+        }
+        h4 {
+            font-size: 17px;
+            margin: 24px 0 8px;
+        }
+        p {
+            margin: 0 0 18px;
+            max-width: var(--measure);
+            color: var(--ink-soft);
+        }
+        .wide-p { max-width: 74ch; }
+
+        /* Masthead */
+        header.masthead {
+            padding: 58px 0 32px;
+        }
+        .masthead-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px 24px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid var(--line-strong);
+            margin-bottom: 26px;
+        }
+        .masthead-meta .firm {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--forest);
+            font-weight: 500;
+        }
+        .masthead-meta .date {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+        }
+        .subtitle {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: clamp(19px, 2.2vw, 22px);
+            line-height: 1.48;
+            color: var(--muted);
+            font-weight: 400;
+            max-width: 58ch;
+            margin: 0;
+        }
+
+        /* Opening letter */
+        main { padding-bottom: 96px; }
+        .letter-opening {
+            padding: 10px 0 40px;
+        }
+        .salutation {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 19px;
+            font-style: italic;
+            color: var(--ink);
+            margin-bottom: 20px;
+        }
+        .signature {
+            margin-top: 26px;
+            margin-bottom: 0;
+            font-family: "Fraunces", Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            color: var(--forest);
+        }
+
+        /* Compact summary ledger */
+        .summary-sheet {
+            background: var(--paper);
+            border-top: 2px solid var(--forest);
+            border-bottom: 1px solid var(--line-strong);
+            border-left: 1px solid var(--line);
+            border-right: 1px solid var(--line);
+            padding: 28px 30px 24px;
+            margin: 12px 0 8px;
+        }
+        .summary-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px 18px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 22px;
+        }
+        .summary-header h2 {
+            font-size: 20px;
+            margin: 0;
+            color: var(--forest);
+        }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 28px 36px;
+            align-items: start;
+        }
+        .summary-col-title {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin: 0 0 12px;
+        }
+        .kv-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .kv-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 14px;
+            padding: 8px 0;
+            border-bottom: 1px solid var(--line);
+            font-size: 14.5px;
+        }
+        .kv-list li:first-child { padding-top: 2px; }
+        .kv-list li.total-row {
+            border-bottom: 1.5px solid var(--ink);
+            padding-bottom: 10px;
+        }
+        .kv-list .label { color: var(--ink-soft); }
+        .kv-list .val {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-variant-numeric: tabular-nums;
+            font-weight: 500;
+            white-space: nowrap;
+            color: var(--ink);
+        }
+        .kv-list .val.big {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 24px;
+            font-weight: 500;
+            color: var(--forest);
+            letter-spacing: -0.02em;
+        }
+        .summary-footnote {
+            margin: 18px 0 0;
+            padding-top: 14px;
+            border-top: 1px solid var(--line);
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: var(--muted);
+            max-width: none;
+        }
+        .compact-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+        .compact-table th,
+        .compact-table td {
+            padding: 7px 6px;
+            border-bottom: 1px solid var(--line);
+            text-align: left;
+            vertical-align: top;
+        }
+        .compact-table th:first-child,
+        .compact-table td:first-child { padding-left: 0; }
+        .compact-table th:last-child,
+        .compact-table td:last-child { padding-right: 0; }
+        .compact-table th {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 10.5px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 500;
+            color: var(--muted);
+            padding-top: 2px;
+        }
+        .compact-table td.r,
+        .compact-table th.r { text-align: right; white-space: nowrap; }
+        .compact-table .window-sub {
+            display: block;
+            font-size: 12px;
+            color: var(--muted);
+            line-height: 1.35;
+        }
+        .mini-note {
+            font-size: 13px;
+            line-height: 1.55;
+            color: var(--muted);
+            margin: 10px 0 0;
+            max-width: none;
+        }
+
+        /* Essay sections */
+        section.essay {
+            padding-top: 52px;
+        }
+        .section-rule {
+            border-top: 1px solid var(--line-strong);
+            padding-top: 28px;
+        }
+
+        /* Inline case headers */
+        .case-meta {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 12px;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+            margin: -4px 0 14px;
+            max-width: none;
+        }
+        .case-meta strong {
+            font-weight: 500;
+            color: var(--ink);
+        }
+        .case-meta .loss-text { color: var(--loss); font-weight: 500; }
+        .case-meta .gain-text { color: var(--forest); font-weight: 500; }
+
+        /* Callout / editorial note */
+        .editorial-box {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--forest);
+            padding: 20px 24px;
+            margin: 28px 0;
+        }
+        .editorial-box.amber {
+            border-left-color: var(--gold);
+        }
+        .editorial-box h4 {
+            margin: 0 0 8px;
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 18px;
+            color: var(--forest);
+        }
+        .editorial-box p {
+            font-size: 15.5px;
+            line-height: 1.65;
+            margin-bottom: 10px;
+        }
+        .editorial-box p:last-child { margin-bottom: 0; }
+
+        /* Contribution bar table (clean, non-dashboard) */
+        .contrib-block {
+            margin: 26px 0 28px;
+            padding: 20px 22px 16px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+        }
+        .contrib-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px 16px;
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--line);
+        }
+        .contrib-head span:first-child {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 17px;
+            color: var(--ink);
+        }
+        .bars {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .bar-row {
+            display: grid;
+            grid-template-columns: 185px 1fr 104px;
+            gap: 12px;
+            align-items: center;
+        }
+        .bar-row .name {
+            font-size: 14px;
+            color: var(--ink-soft);
+        }
+        .bar-row .name small {
+            color: var(--muted);
+            font-size: 12px;
+        }
+        .track {
+            height: 10px;
+            background: var(--cream-deep);
+        }
+        .fill {
+            height: 10px;
+            background: var(--forest);
+        }
+        .fill.loss {
+            background: var(--loss);
+        }
+        .bar-row .val {
+            text-align: right;
+            font-size: 13.5px;
+        }
+        .contrib-foot {
+            margin: 14px 0 0;
+            font-size: 13px;
+            line-height: 1.55;
+            color: var(--muted);
+            max-width: none;
+        }
+
+        /* Data tables */
+        .table-scroll {
+            overflow-x: auto;
+            margin: 20px 0 14px;
+            -webkit-overflow-scrolling: touch;
+        }
+        table.data {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14.5px;
+            background: var(--paper);
+            border-top: 1.5px solid var(--forest);
+        }
+        table.data th,
+        table.data td {
+            text-align: left;
+            padding: 11px 12px;
+            border-bottom: 1px solid var(--line);
+            vertical-align: top;
+        }
+        table.data th {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 11px;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            font-weight: 500;
+            color: var(--muted);
+            background: #F4EFE4;
+        }
+        table.data td.r,
+        table.data th.r {
+            text-align: right;
+            white-space: nowrap;
+        }
+        table.data tr.total td {
+            font-weight: 600;
+            background: #F4EFE4;
+            border-top: 1px solid var(--line-strong);
+            border-bottom: 1.5px solid var(--ink);
+        }
+        table.data td .sub {
+            display: block;
+            margin-top: 3px;
+            font-size: 12.5px;
+            line-height: 1.48;
+            color: var(--muted);
+            font-weight: 400;
+        }
+        table.tieout { min-width: 680px; }
+        .table-caption {
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: var(--muted);
+            margin: 6px 0 22px;
+            max-width: 74ch;
+        }
+
+        /* Appendix banner */
+        section.appendix {
+            padding-top: 72px;
+        }
+        .appendix-banner {
+            border-top: 3px solid var(--forest);
+            border-bottom: 1px solid var(--line-strong);
+            padding: 26px 0 22px;
+            margin-bottom: 34px;
+        }
+        .appendix-banner h2 {
+            margin: 6px 0 10px;
+            color: var(--forest);
+        }
+        .appendix-banner p {
+            margin-bottom: 0;
+            color: var(--muted);
+            font-size: 16px;
+        }
+        .appendix-sub {
+            padding-top: 38px;
+        }
+        .appendix-sub:first-of-type {
+            padding-top: 0;
+        }
+        .appendix-sub h3 {
+            margin-top: 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 16px;
+        }
+
+        /* PDF schedule box */
+        .pdf-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-top: 2px solid var(--forest);
+            padding: 22px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px 24px;
+        }
+        .pdf-card-copy {
+            flex: 1 1 360px;
+        }
+        .pdf-card-copy strong {
+            display: block;
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 19px;
+            font-weight: 500;
+            color: var(--forest);
+            margin-bottom: 4px;
+        }
+        .pdf-card-copy p {
+            font-size: 14.5px;
+            line-height: 1.58;
+            color: var(--muted);
+            margin: 0;
+            max-width: 58ch;
+        }
+        .pdf-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            border: 1px solid var(--forest);
+            cursor: pointer;
+            font-family: inherit;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        .btn.primary {
+            background: var(--forest);
+            color: #F5F1E8;
+        }
+        .btn.primary:hover {
+            background: var(--forest-soft);
+            color: #F5F1E8;
+            text-decoration: none;
+        }
+        .btn.secondary {
+            background: transparent;
+            color: var(--forest);
+        }
+        .btn.secondary:hover {
+            background: var(--cream-deep);
+            color: var(--forest);
+            text-decoration: none;
+        }
+
+        /* Quarterly percentage chart in Appendix B */
+        figure.qchart {
+            margin: 20px 0 12px;
+            padding: 18px 22px 16px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+        }
+        .qgroup {
+            padding: 13px 0 8px;
+            border-top: 1px solid var(--line);
+        }
+        .qgroup:first-child {
+            border-top: 0;
+            padding-top: 2px;
+        }
+        .qhead {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            align-items: baseline;
+            margin-bottom: 8px;
+        }
+        .qdollars {
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--forest);
+        }
+        .qdollars.loss-text { color: var(--loss); }
+        .qrow {
+            display: grid;
+            grid-template-columns: 195px 1fr 82px;
+            gap: 10px;
+            align-items: center;
+            margin: 5px 0;
+        }
+        .qname { font-size: 14px; color: var(--ink-soft); }
+        .qtrack {
+            position: relative;
+            height: 14px;
+        }
+        .qtrack::before {
+            content: "";
+            position: absolute;
+            left: 18%;
+            top: -3px;
+            bottom: -3px;
+            width: 1px;
+            background: var(--ink);
+        }
+        .qbar {
+            position: absolute;
+            top: 1px;
+            height: 12px;
+            display: block;
+        }
+        .qbar.gain { left: 18%; background: var(--forest); }
+        .qbar.loss { right: 82%; background: var(--loss); }
+        .qbar.printed {
+            background: repeating-linear-gradient(-45deg, var(--loss), var(--loss) 3px, #C7A49E 3px, #C7A49E 5px);
+        }
+        .qpct { text-align: right; font-size: 13.5px; }
+        .qmath {
+            margin: 6px 0 0;
+            font-size: 12.5px;
+            line-height: 1.5;
+            max-width: none;
+        }
+        figcaption.qcap {
+            margin-top: 14px;
+            padding-top: 10px;
+            border-top: 1px solid var(--line);
+            font-size: 13px;
+            line-height: 1.55;
+            color: var(--muted);
+        }
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+            margin: 12px 0 10px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+        .swatch {
+            display: inline-block;
+            width: 18px;
+            height: 10px;
+            margin-right: 6px;
+            vertical-align: -1px;
+        }
+        .swatch.gain { background: var(--forest); }
+        .swatch.loss { background: var(--loss); }
+        .swatch.printed {
+            background: repeating-linear-gradient(-45deg, var(--loss), var(--loss) 3px, #C7A49E 3px, #C7A49E 5px);
+        }
+        .proof-line {
+            font-size: 14px;
+            color: var(--ink);
+            margin: 10px 0 6px;
+            max-width: none;
+        }
+
+        /* Ledger filter bar & expandable notes */
+        .ledger-controls {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px 18px;
+            margin: 18px 0 14px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+        .filter-group {
+            border: 0;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .filter-group legend {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+        }
+        .filter-group label {
+            border: 1px solid var(--line-strong);
+            background: var(--paper);
+            padding: 6px 12px;
+            cursor: pointer;
+            font-size: 13.5px;
+            color: var(--ink-soft);
+            transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .filter-group input {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+        .filter-group label:has(input:checked) {
+            background: var(--forest);
+            color: #F5F1E8;
+            border-color: var(--forest);
+        }
+        .filter-group label:hover {
+            border-color: var(--forest);
+        }
+        .toggle-all-btn {
+            background: transparent;
+            border: 0;
+            padding: 6px 2px;
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 12px;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--forest);
+            cursor: pointer;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+        .toggle-all-btn:hover { color: var(--gold); }
+
+        details.ep {
+            border-bottom: 1px solid var(--line);
+        }
+        details.ep summary {
+            cursor: pointer;
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: baseline;
+            gap: 16px;
+            padding: 15px 4px;
+            font-weight: 500;
+            color: var(--ink);
+        }
+        details.ep summary:hover {
+            background: rgba(251, 249, 244, 0.7);
+        }
+        details.ep summary::-webkit-details-marker { display: none; }
+        .ep-title {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+        .ep-title::before {
+            content: "+";
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 500;
+            color: var(--gold);
+            width: 12px;
+            flex-shrink: 0;
+        }
+        details.ep[open] .ep-title::before {
+            content: "-";
+        }
+        .ep-tag {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 11px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--muted);
+            font-weight: 400;
+        }
+        .inside {
+            padding: 2px 12px 20px 26px;
+            max-width: 72ch;
+        }
+        .inside p {
+            font-size: 15.5px;
+            line-height: 1.66;
+            margin-bottom: 12px;
+        }
+        .inside p:last-child { margin-bottom: 0; }
+        .facts {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 12.5px;
+            line-height: 1.55;
+            color: var(--muted);
+            margin-bottom: 12px;
+        }
+
+        body:has(#f-gain:checked) #ledger .ep:not(.gain),
+        body:has(#f-loss:checked) #ledger .ep:not(.loss),
+        body:has(#f-open:checked) #ledger .ep:not(.open) {
+            display: none;
+        }
+
+        /* Footer / colophon */
+        footer.colophon {
+            margin-top: 56px;
+            padding-top: 22px;
+            border-top: 1.5px solid var(--ink);
+            font-size: 13.5px;
+            line-height: 1.65;
+            color: var(--muted);
+        }
+        footer.colophon p {
+            max-width: 76ch;
+            margin-bottom: 10px;
+            color: var(--muted);
+        }
+        footer.colophon p:last-child { margin-bottom: 0; }
+
+        /* Mobile responsiveness */
+        @media (max-width: 760px) {
+            html { scroll-padding-top: 116px; }
+            .wrap { padding: 0 18px; }
+            body { font-size: 16.5px; }
+            nav.top .wrap {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+                padding-top: 10px;
+                padding-bottom: 9px;
+                min-height: 0;
+            }
+            .top-links {
+                width: 100%;
+                gap: 6px 13px;
+                flex-wrap: wrap;
+            }
+            .top-links a {
+                font-size: 13px;
+            }
+            header.masthead { padding: 36px 0 24px; }
+            .summary-sheet { padding: 20px 18px 18px; }
+            .summary-grid { grid-template-columns: 1fr; gap: 24px; }
+            .bar-row { grid-template-columns: 1fr auto; gap: 4px 10px; }
+            .bar-row .name { grid-column: 1 / 2; }
+            .bar-row .val { grid-column: 2 / 3; grid-row: 1; }
+            .bar-row .track { grid-column: 1 / -1; }
+            .qrow { grid-template-columns: 1fr auto; }
+            .qname { grid-column: 1 / -1; }
+            .qhead { flex-direction: column; align-items: flex-start; gap: 2px; }
+            figure.qchart { padding: 14px 14px 12px; }
+            .contrib-block { padding: 16px 14px 14px; }
+            .pdf-card { padding: 18px; }
+            .inside { padding-left: 14px; padding-right: 4px; }
+            section.essay { padding-top: 42px; }
+            section.appendix { padding-top: 52px; }
+        }
+
+        /* Print styling */
+        @media print {
+            * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+            body { background: #FFFFFF; font-size: 11pt; line-height: 1.55; }
+            nav.top, .ledger-controls { display: none !important; }
+            .ep { display: block !important; }
+            .inside { display: block !important; }
+            details.ep, .editorial-box, .summary-sheet, .pdf-card, tr, .qgroup { break-inside: avoid; }
+            a { color: inherit; text-decoration: none; }
+        }
+
+        .public-note {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--gold);
+            padding: 14px 18px;
+            margin: 0 0 28px;
+            font-size: 14.5px;
+            line-height: 1.6;
+            color: var(--muted);
+            max-width: none;
+        }
+        .bar-row { grid-template-columns: 185px 1fr 88px; }
+
+        @page { size: letter; margin: 0.6in; }
+    </style>
+</head>
+<body>
+    <nav class="top" aria-label="Section navigation">
+        <div class="wrap">
+            <a class="brand" href="https://oldlogancapital.com/">Old Logan Capital<span>2026 Year-End Review · Public Edition</span></a>
+            <div class="top-links">
+                <a href="#letter">Letter</a>
+                <a href="#result">Result</a>
+                <a href="#decisions">Decisions</a>
+                <a href="#mistakes">Mistakes</a>
+                <a href="#outlook">2027</a>
+                <a href="#appendix">Appendix</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="masthead" id="letter">
+            <div class="wrap">
+                <div class="masthead-meta">
+                    <span class="firm">Old Logan Capital</span>
+                    <span class="date">Year-End 2026 · Public Edition</span>
+                </div>
+                <h1>2026 Year-End Review</h1>
+                <p class="subtitle">How the year went, told in percentages, basis points, and gains or losses.</p>
+            </div>
+        </header>
+
+        <div class="letter-opening">
+            <div class="wrap">
+                <p class="public-note">This is the public edition of the 2026 review. Partnership dollar amounts, share counts, and position sizes are omitted. Returns are percentages. Gaps versus benchmarks are in basis points. Closed trades are described as a gain or a loss, with the percentage on that trade’s own cost where we have it. Limited partners receive a separate edition with the full figures.</p>
+
+                <p class="salutation">Dear Readers,</p>
+
+                <p>This review covers Old Logan Capital’s partnership account for 2026. The individual account is excluded throughout, and Riskified, which we are holding into 2027, sits outside realized results.</p>
+
+                <p>Fourteen closed trades finished the year as a net gain. The partnership account reported a +66.3% year-to-date rate of return as of November 20. That is 6,432 basis points ahead of the account’s printed benchmark of +1.98%, and 6,435 basis points ahead of SPY’s +1.95%. A closed-trade percentage and the reported return on the account measure different things, so we keep them separate throughout this letter.</p>
+
+                <p>Definium Therapeutics stock and Anterix produced about 79% of the year’s net realized gain. Much of the result also came from positions carried into the year: Definium, the June Planet Labs sale, and Nebius were held coming out of 2025. Together those three produced 76.11% of the net realized gain. Trades opened and closed in 2026 produced 23.89%.</p>
+
+                <p>The numbers show how the trades ended, not which decisions we’d repeat. We made money on Anterix and still think we sold too slowly. We lost money on Amtech and would get out the same way again. Below, we answer four questions in order: what drove the result, how we made decisions, where we got it wrong, and what we’re watching in 2027. You should be able to read the whole year here without opening a single trade note, and check the percentages in the <a href="#appendix">appendix</a> if you want to.</p>
+
+                <p class="signature">The Partners at Old Logan Capital</p>
+            </div>
+        </div>
+
+        <div class="wrap">
+            <aside class="summary-sheet" aria-label="Summary of 2026 partnership results">
+                <div class="summary-header">
+                    <h2>2026 Summary</h2>
+                    <span class="kicker">Public edition</span>
+                </div>
+                <div class="summary-grid">
+                    <div>
+                        <p class="summary-col-title">Closed-trade result (14 trades)</p>
+                        <ul class="kv-list">
+                            <li class="total-row">
+                                <span class="label"><strong>Net result</strong></span>
+                                <span class="val big gain-text">Gain</span>
+                            </li>
+                            <li>
+                                <span class="label">Definium stock + Anterix</span>
+                                <span class="val">79.40%</span>
+                            </li>
+                            <li>
+                                <span class="label">Other 12 closed trades</span>
+                                <span class="val">20.60%</span>
+                            </li>
+                            <li>
+                                <span class="label">Carried in from 2025 (3 positions)</span>
+                                <span class="val">76.11%</span>
+                            </li>
+                            <li>
+                                <span class="label">Opened &amp; closed in 2026</span>
+                                <span class="val">23.89%</span>
+                            </li>
+                            <li>
+                                <span class="label">Losing trades, share of net gain</span>
+                                <span class="val loss-text">−18.39%</span>
+                            </li>
+                        </ul>
+                        <p class="mini-note">Shares of the year’s net realized gain. Purchase through exit, including dividends and recorded trading fees. Not an account return. Riskified (held into 2027) is excluded.</p>
+                    </div>
+                    <div>
+                        <p class="summary-col-title">Reported Account Returns (as of Nov 20)</p>
+                        <table class="compact-table">
+                            <thead>
+                                <tr>
+                                    <th>Window</th>
+                                    <th class="r">Old Logan</th>
+                                    <th class="r">vs SPY</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>YTD<span class="window-sub">Jan 1 to Nov 20, 2026</span></td>
+                                    <td class="r num gain-text">+66.3%</td>
+                                    <td class="r num">+6,435 bp<span class="window-sub">SPY +1.95%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>1 Year<span class="window-sub">Nov 20, 2025 to Nov 20, 2026</span></td>
+                                    <td class="r num gain-text">+83.54%</td>
+                                    <td class="r num">+7,669 bp<span class="window-sub">SPY +6.85%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Total<span class="window-sub">Feb 7, 2025 to Nov 20, 2026</span></td>
+                                    <td class="r num gain-text">+115.99%</td>
+                                    <td class="r num">+9,891 bp<span class="window-sub">SPY +17.08%</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="mini-note">As of November 20, 2026, YTD total returns were SPY +1.95%, Nasdaq Composite −2.18%, and Russell 2000 +5.11%. Year to date, the partnership was 6,848 basis points ahead of the Nasdaq Composite and 6,119 basis points ahead of the Russell 2000. Calendar 2025 partnership return was +28.3% per the 2025 Annual Letter, 1,330 basis points ahead of the same-period S&amp;P 500 total return.</p>
+                    </div>
+                </div>
+                <p class="summary-footnote">Closed-trade percentages below divide each trade’s gain or loss by that trade’s own cost. Those percentages do not add, and they are not a return on the account. Share of net realized gain is a different measure: it shows how much of the year’s closed-trade result each line produced. Reported account returns (+66.3% YTD) reflect partnership account performance as of November 20, the latest reported date. Both views are itemized in the <a href="#returns">appendix</a>.</p>
+            </aside>
+        </div>
+
+        <section class="essay" id="result">
+            <div class="wrap">
+                <div class="section-rule">
+                    <h2>What drove the result?</h2>
+
+                    <p>Definium Therapeutics stock was our largest contributor, a gain of 173.54% on cost and 47.78% of the year’s net realized gain. Anterix was second, a gain of 94.95% on cost and 31.62% of the net realized gain. Together those two stocks produced 79.40% of the result. Without Definium stock, the other thirteen closed trades still produced 52.22% of the net gain. Without Anterix, the other thirteen produced 68.38%. Without both, the remaining twelve trades still produced 20.60%. The rest of the book made money, and those two positions made most of it.</p>
+
+                    <p>Three of the positions sold this year were carried in from 2025: Definium Therapeutics, the June Planet Labs sale, and Nebius. Planet Labs and Definium also had purchases in 2026. Because those shares were bought earlier, their gains include price movement from before 2026. Together, the three carried-in positions produced a 68.95% gain on the cost of the shares sold, and 76.11% of the year’s net realized gain. Trades opened and closed entirely within 2026 produced 23.89%. Both belong in the result.</p>
+
+                    <h3>Positions carried into 2026</h3>
+                    <div class="table-scroll">
+                        <table class="data">
+                            <thead>
+                                <tr>
+                                    <th>Position sold in 2026</th>
+                                    <th>Sale window</th>
+                                    <th class="r">Result</th>
+                                    <th class="r">On cost</th>
+                                    <th class="r">Share of net gain</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Definium Therapeutics<span class="sub">Includes MindMed lots and 2026 purchases; stock only</span></td>
+                                    <td>Aug 24 to Oct 13</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num gain-text">+173.54%</td>
+                                    <td class="r num">47.78%</td>
+                                </tr>
+                                <tr>
+                                    <td>Planet Labs, June sale<span class="sub">Position carried into June; separate from July re-entry</span></td>
+                                    <td>June 16</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num gain-text">+60.15%</td>
+                                    <td class="r num">17.33%</td>
+                                </tr>
+                                <tr>
+                                    <td>Nebius<span class="sub">Carried from 2025</span></td>
+                                    <td>Jan 6 and Feb 5</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num gain-text">+20.35%</td>
+                                    <td class="r num">11.00%</td>
+                                </tr>
+                                <tr class="total">
+                                    <td>Total carried-in positions</td>
+                                    <td>3 positions</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num gain-text">+68.95%</td>
+                                    <td class="r num">76.11%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table-caption">The July Planet Labs re-entry was a 31.12% loss on cost. It was opened and closed in July and sits inside the 23.89% from 2026-opened trades. The 68.95% figure is the combined gain on the cost of the three carried-in positions, not an account return.</p>
+
+                    <h3>Across the rest of the book</h3>
+                    <p>Grouped into twelve ledger lines (counting the three expired Definium covered calls as one net), seven lines were gains and five were losses. The losing lines offset 18.39% of the year’s net realized gain. Outside Definium stock and Anterix, the June Planet Labs sale was a 60.15% gain, Nebius was a 20.35% gain, three expired Definium $45 covered calls expired as a gain, Intel was an 8.95% gain on a short-term rebound, and Archrock was a gain, including dividends, while steadying the account during an AI selloff. The smallest losing line was Palantir, a 3.36% loss on cost. The largest was Oscar Health, a 13.85% loss on cost.</p>
+
+                    <div class="contrib-block" aria-label="Share of 2026 net realized gain by line">
+                        <div class="contrib-head">
+                            <span>Share of net realized gain by line</span>
+                            <span class="kicker">One scale, longest bar is Definium (47.78%)</span>
+                        </div>
+                        <div class="bars">
+                            <div class="bar-row"><div class="name">Definium stock <small>(DFTX)</small></div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val num gain-text">+47.78%</div></div>
+                            <div class="bar-row"><div class="name">Anterix <small>(ATEX)</small></div><div class="track"><div class="fill" style="width:66.18%"></div></div><div class="val num gain-text">+31.62%</div></div>
+                            <div class="bar-row"><div class="name">Planet Labs, June <small>(PL)</small></div><div class="track"><div class="fill" style="width:36.27%"></div></div><div class="val num gain-text">+17.33%</div></div>
+                            <div class="bar-row"><div class="name">Nebius <small>(NBIS)</small></div><div class="track"><div class="fill" style="width:23.02%"></div></div><div class="val num gain-text">+11.00%</div></div>
+                            <div class="bar-row"><div class="name">Covered calls <small>(3 DFTX calls)</small></div><div class="track"><div class="fill" style="width:12.64%"></div></div><div class="val num gain-text">+6.04%</div></div>
+                            <div class="bar-row"><div class="name">Intel <small>(INTC)</small></div><div class="track"><div class="fill" style="width:8.27%"></div></div><div class="val num gain-text">+3.95%</div></div>
+                            <div class="bar-row"><div class="name">Archrock <small>(AROC)</small></div><div class="track"><div class="fill" style="width:1.40%"></div></div><div class="val num gain-text">+0.67%</div></div>
+                            <div class="bar-row"><div class="name">Palantir <small>(PLTR)</small></div><div class="track"><div class="fill loss" style="width:3.10%"></div></div><div class="val num loss-text">−1.48%</div></div>
+                            <div class="bar-row"><div class="name">Amtech Systems <small>(ASYS)</small></div><div class="track"><div class="fill loss" style="width:5.46%"></div></div><div class="val num loss-text">−2.61%</div></div>
+                            <div class="bar-row"><div class="name">Planet Labs, July <small>(PL)</small></div><div class="track"><div class="fill loss" style="width:7.66%"></div></div><div class="val num loss-text">−3.66%</div></div>
+                            <div class="bar-row"><div class="name">Regal Rexnord <small>(RRX)</small></div><div class="track"><div class="fill loss" style="width:8.77%"></div></div><div class="val num loss-text">−4.19%</div></div>
+                            <div class="bar-row"><div class="name">Oscar Health <small>(OSCR)</small></div><div class="track"><div class="fill loss" style="width:13.50%"></div></div><div class="val num loss-text">−6.45%</div></div>
+                        </div>
+                        <p class="contrib-foot">Partnership account, 2026. Individual account excluded. Bars show each line’s share of the year’s net realized gain, not the percentage on that trade’s cost. Covered calls are three expired $45 Definium calls recorded as one net. Riskified is held into 2027 and is excluded.</p>
+                    </div>
+
+                    <p>To keep the numbers distinct: the gain above is the closed-trade result, not an investor’s percentage return. Separately, the partnership account reported +66.3% year to date as of November 20, +83.54% over one year, and +115.99% since February 7, 2025. Individual trade percentages, such as Definium’s +173.54% or Oscar’s −13.85%, divide each trade’s gain or loss by its own cost and do not add. All three appear in the appendix.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="essay" id="decisions">
+            <div class="wrap">
+                <div class="section-rule">
+                    <h2>How did we make decisions?</h2>
+
+                    <p>Before we buy, we write down what we think will happen, what would tell us we’re wrong, and how much we’re willing to risk. When the trade is over, that’s what we go back to. We want the loss if we’re wrong to be smaller than the gain if we’re right, and we pass on trades that pay about the same for being right as they cost for being wrong.</p>
+
+                    <p>A full position is about a fifth of the account, so we don’t usually buy it all on day one. We start with part of the position and add when the price confirms the idea, and we stop adding when the market is weakening and higher purchases are just a way to stay involved. When a stock breaks the levels we’re watching, or a winner starts making a top, we let the price settle the argument. Staying because the original story still sounds right is how a small loss turns into a trade we can’t defend. Where a trade note in the appendix carries a grade, it runs from 1 to 5 (higher is better) on thesis, sizing, and execution, and the decision sets the grade rather than the outcome.</p>
+
+                    <h3>Anterix</h3>
+                    <p class="case-meta"><span class="gain-text">Gain, +94.95% on cost</span> | Thesis 4, Sizing 4, Execution 3</p>
+
+                    <p>We made money on Anterix and still think we sold too slowly. It is the clearest example of how we build a position, and a fair look at where our exit discipline was looser than our entry.</p>
+
+                    <p>The FCC was opening the 900 MHz band to broader broadband use. Anterix owned licenses in that band, and we thought the change made them valuable enough to support a stock price around twice what we paid. We started the position on April 17, then added on April 21 once the stock broke above the levels we were watching. We’d build the position the same way again. Thesis 4, sizing 4.</p>
+
+                    <p>We sold part of the position in July and the rest across three sales in September. By the time we acted, the stock had already given us a reason to sell. We were clearer about what would get us to buy more than about what would get us out, which is why execution is a 3 even on our second-largest gain. (<a href="#ep-atex">Anterix trade note</a>)</p>
+
+                    <h3>Definium and Planet Labs</h3>
+                    <p class="case-meta"><strong>Definium stock</strong> <span class="gain-text">Gain, +173.54%</span> | <strong>Covered calls</strong> <span class="gain-text">Gain</span> | <strong>Planet Labs, June</strong> <span class="gain-text">Gain, +60.15%</span></p>
+
+                    <p>We’d owned some of our Definium Therapeutics shares since the company was called MindMed. The clinical trial data still looked good when we started selling, but after the release the rallies began stopping below previous highs and the stock looked weaker than it had in prior weeks. Rather than argue with the chart, we sold out-of-the-money $45 calls while the stock digested the move, giving up upside above the strike on covered shares in exchange for premium across three expired contracts (recorded separately from the stock). We sold the stock in stages from August 24 to October 13, and we’d handle the exit the same way again. (<a href="#ep-dftx">Definium</a>, <a href="#ep-calls">covered calls</a>)</p>
+
+                    <p>With Planet Labs, we thought going into 2025 that investors would pay more attention to space, and we could see enough of the backlog and revenue detail to work out a rough valuation on the back of an envelope. The stock moved much faster than we expected, and we got caught up watching it go before selling the remaining position on June 16 for a 60.15% gain on cost. Looking back, we would have taken more off in pieces while it was running. Our view of management also changed. On June 5, with the shares near their highs and the company worth about $15 billion, Planet opened an <a href="https://www.sec.gov/Archives/edgar/data/1836833/000114036126024104/ny20075555x2_424b5.htm">at-the-market program for up to $1.5 billion in stock sales</a>. Raising money at a good price makes sense, but at that size we didn’t think management was careful enough about what the dilution could mean for existing shareholders. (<a href="#ep-pljune">Planet Labs, June note</a>)</p>
+
+                    <h3>Intel and Archrock</h3>
+                    <p class="case-meta"><strong>Intel</strong> <span class="gain-text">Gain, +8.95%</span> | Thesis 4, Sizing 4, Execution 4 | <strong>Archrock</strong> <span class="gain-text">Gain</span></p>
+
+                    <p>Intel had sold off hard without a change in the business that explained the size of the drop, and we liked the odds of a bounce. We weren’t buying it because we had a new long-term view of Intel. We bought a first lot at $90.00, then put a similar amount to work again at $104.32 once the rebound was underway, and sold both lots above cost in October ($113.39 on October 6 and $98.28 on October 14). We’d take that trade again. (<a href="#ep-intc">Intel note</a>)</p>
+
+                    <p>When AI names were selling off, we also wanted something in the account that didn’t need those stocks to turn around. Archrock is in natural gas compression and pays a dividend. We started in February, added in April, reinvested dividends, and sold in May for a net gain. It wasn’t a big winner, and we didn’t need it to be; it helped steady the book during a volatile stretch. (<a href="#ep-aroc">Archrock note</a>)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="essay" id="mistakes">
+            <div class="wrap">
+                <div class="section-rule">
+                    <h2>Where did we get it wrong?</h2>
+
+                    <p>Five closed trades were losses, together offsetting 18.39% of the year’s net realized gain. We also missed a good re-entry after a winning exit in Nebius. Each one points to a specific mistake we want to avoid repeating.</p>
+
+                    <h3>Amtech Systems</h3>
+                    <p class="case-meta"><span class="loss-text">Loss, −23.25% on cost</span> | Bought June 15, sold June 29 to 30 | Thesis 2, Execution 3</p>
+
+                    <p>Amtech is our clearest example of why being right about a theme isn’t enough. Micron, Sandisk, SK Hynix, and Samsung had already run, along with many of the equipment stocks, and we hadn’t owned them. We were still interested in the money going into advanced packaging, the step where chips are stacked and connected. Amtech was talking about work with a large cloud company, and we bought on June 15 thinking those orders could help turn the business around.</p>
+
+                    <p>Instead, growth at Amtech slowed and the larger packaging companies kept winning the orders we thought might go to smaller suppliers. We were out by June 30. We’d sell it again, which is why execution is a 3, but we wouldn’t buy it again on the same evidence (thesis 2). There’s an old railroad comparison Druckenmiller has used: the company selling ties can look great while the track is being laid, but it needs new orders once that stretch is built. Even while the data center and memory buildout is going strong, we still need to see who is actually getting paid rather than assuming orders will trickle down to a smaller supplier. (<a href="#ep-asys">Amtech note</a>)</p>
+
+                    <h3>Nebius</h3>
+                    <p class="case-meta"><span class="gain-text">Gain, +20.35% on cost</span> | Missed setup after exit</p>
+
+                    <p>Nebius shows how a good exit can bias the next decision. It gave us exposure to the AI infrastructure buildout with a clear level where we’d get out if we were wrong, and upside we thought justified the risk. We sold as planned in two pieces on January 6 and February 5, taking some off first so we could keep a position if the stock kept going. We’d make those sales again.</p>
+
+                    <p>What bothers us is that we stopped looking at it after we sold. A similar setup came back shortly after the final sale, and the stock went on to make new highs. Looking back, there was another good trade there at roughly the same size. We’d just decided to get out, and we let that decision color how we looked at the next setup. If we’d never owned it, we probably would have taken a harder look. (<a href="#ep-nbis">Nebius note</a>)</p>
+
+                    <h3>Oscar Health</h3>
+                    <p class="case-meta"><span class="loss-text">Loss, −13.85% printed</span> | Buys at $28.07, $29.98, $30.10, and $32.70 | Sold at $25.98 on Nov 19 | Thesis 3, Sizing 2, Execution 3</p>
+
+                    <p>Oscar Health was our largest losing line by share of the year’s result. Health insurers had a tailwind and Oscar’s chart gave us an entry we liked. We also thought a Democratic wave at the midterms would help the stock, and that investors would start pricing it in ahead of the vote. They didn’t.</p>
+
+                    <p>The bigger mistake was how we sized it. We bought at $28.07 and added three times at higher prices ($29.98, $30.10, and $32.70) even as the broader market was weakening. We usually add because the evidence has gotten better, and here it hadn’t. We’d consider the first buy again; the three adds are what we’d change (sizing 2). We got out on November 19 after the stock broke $27.50, though the sale printed at $25.98, below the level we were using. (<a href="#ep-oscr">Oscar Health note</a>)</p>
+
+                    <h3>Regal Rexnord</h3>
+                    <p class="case-meta"><span class="loss-text">Loss, −18.65% on cost</span> | Bought at $214.52 Jul 13, sold at $174.52 Aug 10 | Thesis 2, Execution 3</p>
+
+                    <p>We were following the interest in SpaceX without owning it in this account, and we thought investors were starting to look toward robotics. We bought Regal Rexnord on July 13 at $214.52 because we liked the business and thought automation spending would show up in its orders. Customers weren’t putting robots to work as quickly as we’d expected, and manufacturers weren’t going to increase production on our timetable. We sold on August 10 at $174.52 when the stock broke the moving averages we were watching. (<a href="#ep-rrx">Regal Rexnord note</a>)</p>
+
+                    <h3>Planet Labs (July re-entry)</h3>
+                    <p class="case-meta"><span class="loss-text">Loss, −31.12% on cost</span> | Bought at $30.83 Jul 6, sold Jul 17 | Execution 3</p>
+
+                    <p>Three weeks after our June sale, the pullback in Planet Labs looked like a chance to get back into a stock we hadn’t ridden as far as we would have liked. We bought on July 6 because it looked like the selling had let up. In hindsight, we were too quick to read a pause as the start of a rebound. Eleven days later there was still no bounce, the levels and moving averages we watch were broken, and we sold. We’d get out again under those conditions, but we’d want to see more from the stock before buying it back. (<a href="#ep-pljuly">Planet Labs, July note</a>)</p>
+
+                    <h3>Palantir</h3>
+                    <p class="case-meta"><span class="loss-text">Loss, −3.36% printed</span> | Built in three lots | Sold in two stages in November</p>
+
+                    <p>We liked Palantir’s exposure to AI in both government and commercial software, and we built the position in three lots as the stock moved our way. We also thought investors would start pricing in a political outcome ahead of the midterms. We underestimated how much the election would matter to the trade, and the market didn’t price it the way we expected. When it went against us, we sold in two pieces in November and kept the loss small. We’d handle the exit the same way. What we’d rethink is how much of the case depended on what other investors would do before the election. (<a href="#ep-pltr">Palantir note</a>)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="essay" id="outlook">
+            <div class="wrap">
+                <div class="section-rule">
+                    <h2>What are we watching in 2027?</h2>
+
+                    <p>The mistakes above are the ones we want 2027 to be built around. We’re not naming new stocks here. We want to spend more time on a few themes, and we want the next buy to wait on evidence we can check.</p>
+
+                    <h3>Robotics</h3>
+                    <p>Robotics is one of those themes. With <a href="#ep-rrx">Regal Rexnord</a>, we thought more customers were ready to put robots to work than actually were, and we were early on what that would mean for orders. The <a href="https://www.automate.org/robotics/news/north-american-robot-orders-increase-24-8-in-third-quarter-of-2026" target="_blank" rel="noopener noreferrer">Association for Advancing Automation’s Q3 2026 data</a> shows how uneven that demand still is. North American robot orders rose 24.8% from a year earlier, but the increase came from semiconductors (+97.6%), auto parts suppliers (+90.4%), and pharma (+38.7%). Food and consumer goods fell 23.7%.</p>
+
+                    <p>That split is why we’re skeptical of how quickly the market expects humanoid robots to show up. It reminds us of the COVID-era EV trade, when investors assumed full battery-electric vehicles would take over and hybrids would barely matter. Buyers wanted a practical middle ground instead. By Q3 2026, <a href="https://www.urbanscience.com/resources/q3-2026-us-ev-sales-report-hybrids-sustain-electrified-share/" target="_blank" rel="noopener noreferrer">hybrids accounted for nearly two-thirds of U.S. electrified vehicle sales</a>, while pure EV share stalled.</p>
+
+                    <p>We think robotics will take a similar path. A humanoid walking around a living room is still an uncomfortable idea for most people, and the job is harder than a factory demo makes it look. A home has stairs, pets, kids, uneven rugs, changing light, and things that bend or break, like laundry and glassware. The machine has to keep its balance, grip without crushing, and run for hours without falling. A repeatable factory task is a much smaller problem.</p>
+
+                    <p>Until that home training data exists, we think the nearer opportunity is collaborative robots, or cobots, and other task-specific machines that help people inside a structured workplace. <a href="https://www.automate.org/robotics/news/north-american-robot-orders-increase-24-8-in-third-quarter-of-2026" target="_blank" rel="noopener noreferrer">A3 reported that cobot orders jumped 56% in Q3 2026</a>. This time we want to know who’s already buying, whether suppliers can deliver fast enough, and when those orders are likely to show up at a company we’d actually own.</p>
+
+                    <h3>AI buildout debt</h3>
+                    <p>We’re also watching how the AI buildout is being paid for. <a href="https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3669955" target="_blank" rel="noopener noreferrer">S&amp;P Global Ratings</a> estimates that capital spending across the six largest U.S. builders will approach $1.5 trillion in 2027, triple 2025 levels. Nearly $600 billion of debt was raised in 2026 alone. <a href="https://www.morningstar.com/markets/morningstar-dbrs-strong-demand-keeps-hyperscalers-buildout-mode" target="_blank" rel="noopener noreferrer">Morningstar DBRS</a> projects another $220 billion to $300 billion of hyperscaler bond issuance in 2027. <a href="https://www.janushenderson.com/en-us/investor/article/how-does-the-ai-capex-cycle-pay-for-itself/" target="_blank" rel="noopener noreferrer">Janus Henderson</a> estimates the industry will need more than $2 trillion of annual AI revenue by 2030 just to earn a 15% return on the capital going in.</p>
+
+                    <p>That mix of cash and debt matters if the revenue comes in slower than expected. As <a href="https://www.pimco.com/us/en/insights/the-credit-market-lens-in-a-slower-ai-buildout-who-captures-the-scarcity-premium" target="_blank" rel="noopener noreferrer">PIMCO’s credit research</a> notes, the large cloud companies can absorb a delay in construction or in getting paid for the new capacity. Leveraged data-center operators and borrowers backed by GPUs have much less room. In 2027 we want to separate the companies paying for this from cash on the balance sheet from the ones relying on debt, and we want to watch credit spreads for early signs that spending is starting to slow.</p>
+
+                    <h3>Unpriced political outcomes</h3>
+                    <p>We also want to be more careful with trades that depend on an election. In <a href="#ep-oscr">Oscar Health</a> and <a href="#ep-pltr">Palantir</a>, we expected investors to start pricing in a midterm outcome ahead of the November vote. They didn’t. <a href="https://www.man.com/insights/views-from-the-floor-2026-27-Oct" target="_blank" rel="noopener noreferrer">Man Group noted in late October</a> that equity markets largely would not pay up for a political outcome before the votes were counted. <a href="https://www.bny.com/assets/investments/imemea/articles/pdf/US-Midterms-2026-Key-Policy-and-Market-Considerations.pdf" target="_blank" rel="noopener noreferrer">BNY’s policy analysis</a> makes a related point. If control in Washington is divided, healthcare subsidies, defense budgets, and tariff changes are more likely to move through 2027 debt-ceiling and spending fights than through a sudden move after the election.</p>
+
+                    <p>Next time we won’t treat an election date as a reason to own a stock by itself. We want to see a budget that has been enacted, a rule that has been signed, or a company revising its guidance before we put money behind a policy idea.</p>
+
+                    <h3>AI cryptanalysis and post-quantum upgrades</h3>
+                    <p>Late in 2026 we also saw how fast a cryptography headline can move prices. Rumors that a frontier AI lab had broken 2048-bit RSA encryption landed alongside Anthropic’s theoretical papers on lattice cryptography and a December 2 warning from the NSA, CISA, and ONCD telling national security operators to speed up the move to post-quantum encryption. Bitcoin fell roughly 7%. IonQ rose 20% in a single session, and Quantinuum rose 65% on the week.</p>
+
+                    <p>The independent Cryptography Incident Review Group was much calmer. RSA-2048 has not been broken. The new attacks still need impractical key sizes or large quantum computers that do not exist yet. The episode still matters for 2027, because AI is shortening the time it takes to attack a cipher, and companies are starting to treat post-quantum upgrades as a current budget item rather than a distant compliance project. After <a href="#ep-asys">Amtech Systems</a>, we don’t want to chase quantum hardware names on a headline. We want to see federal mandates and enterprise upgrades show up as booked revenue at cybersecurity, public-key infrastructure, and networking companies.</p>
+
+                    <p>One habit we can change right away is to keep watching a name after we sell it. We followed our plan getting out of <a href="#ep-nbis">Nebius</a>, then missed a setup we’d have looked at seriously if we hadn’t just owned the stock.</p>
+
+                    <div class="editorial-box amber">
+                        <h4>Holding into 2027: Riskified</h4>
+                        <p>We still own Riskified and plan to hold it into 2027, so it is kept outside realized results. One risk we’re watching is what happens if widely used encryption can be broken at scale. For an online store, that could mean more stolen accounts and more orders placed with someone else’s information, while the store still has to let good customers check out. Riskified helps merchants make that call and covers eligible chargebacks on the orders it approves. We think merchants will give Riskified more of that work if fraud gets harder to manage. If the losses don’t show up, or if merchants spend the money somewhere else, we’re wrong. (<a href="#ep-rskd">Riskified note</a>)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="appendix" id="appendix">
+            <div class="wrap">
+                <div class="appendix-banner">
+                    <span class="kicker">Appendix</span>
+                    <h2>Trade percentages, quarterly marks, and notes</h2>
+                    <p>Public figures for the partnership account in 2026. Percentages, basis points, and whether each closed trade was a gain or a loss.</p>
+                </div>
+
+                <div class="appendix-sub" id="returns">
+                    <h3>A. Individual Trade Percentages &amp; Quarterly Marks</h3>
+                    <p class="wide-p">Each percentage below is the realized gain or loss on that trade divided by what the trade cost, rounded half up to the nearest hundredth, marked by the quarter the sale closed. The percentages do not add, and they are not a return on the account. The quarter labels show each window’s share of the year’s net realized gain.</p>
+                    <p class="wide-p">Nebius, the June Planet Labs sale, and Definium were bought earlier, so their gains include movement from before 2026 and are marked in the quarter we sold. Riskified is held into 2027 and is excluded from these figures.</p>
+
+                    <figure class="qchart">
+                        <div class="qgroup">
+                            <div class="qhead">
+                                <span class="kicker">Q1 (January 1 to March 31)</span>
+                                <span class="qdollars num">+11.00% of net gain</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Nebius</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:9.27%"></i></span>
+                                <span class="qpct num">+20.35%</span>
+                            </div>
+                        </div>
+
+                        <div class="qgroup">
+                            <div class="qhead">
+                                <span class="kicker">Q2 (April 1 to June 30)</span>
+                                <span class="qdollars num">+15.39% of net gain</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Planet Labs, June sale</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:27.40%"></i></span>
+                                <span class="qpct num">+60.15%</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Amtech Systems</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar loss" style="width:10.59%"></i></span>
+                                <span class="qpct num loss-text">−23.25%</span>
+                            </div>
+                            <p class="qmath muted">Archrock was a gain in Q2. Its cost is not stated here, so it has no percentage bar.</p>
+                        </div>
+
+                        <div class="qgroup">
+                            <div class="qhead">
+                                <span class="kicker">Q3 (July 1 to September 30)</span>
+                                <span class="qdollars num">+29.81% of net gain</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Planet Labs, July re-entry</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar loss" style="width:14.18%"></i></span>
+                                <span class="qpct num loss-text">−31.12%</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Regal Rexnord</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar loss" style="width:8.50%"></i></span>
+                                <span class="qpct num loss-text">−18.65%</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Anterix</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:43.26%"></i></span>
+                                <span class="qpct num">+94.95%</span>
+                            </div>
+                            <p class="qmath muted">The covered calls expired as a gain in Q3 and have no purchase cost to divide by, so they have no percentage bar.</p>
+                        </div>
+
+                        <div class="qgroup">
+                            <div class="qhead">
+                                <span class="kicker">Crosses September 30 (August 24 to October 13)</span>
+                                <span class="qdollars num">+47.78% of net gain</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Definium Therapeutics</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:79.06%"></i></span>
+                                <span class="qpct num">+173.54%</span>
+                            </div>
+                            <p class="qmath muted">Sold from August 24 through October 13, so the stock gain is not placed in one quarter. The call premium is in Q3 above.</p>
+                        </div>
+
+                        <div class="qgroup">
+                            <div class="qhead">
+                                <span class="kicker">Q4 (October 1 to December 31)</span>
+                                <span class="qdollars num loss-text">−3.98% of net gain</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Intel</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:4.08%"></i></span>
+                                <span class="qpct num">+8.95%</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Palantir</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar loss printed" style="width:1.53%"></i></span>
+                                <span class="qpct num loss-text">−3.36%</span>
+                            </div>
+                            <div class="qrow">
+                                <span class="qname">Oscar Health</span>
+                                <span class="qtrack" aria-hidden="true"><i class="qbar loss printed" style="width:6.31%"></i></span>
+                                <span class="qpct num loss-text">−13.85%</span>
+                            </div>
+                            <p class="qmath muted">Palantir and Oscar use the percentage printed in the trade note.</p>
+                        </div>
+
+                        <figcaption class="qcap">Bar length is percentage of each trade’s own cost on one scale; the longest bar is Definium (+173.54%). Quarter labels are each window’s share of the year’s net realized gain. Partnership account, 2026.</figcaption>
+                    </figure>
+
+                    <div class="legend">
+                        <span><i class="swatch gain"></i>Recomputed gain</span>
+                        <span><i class="swatch loss"></i>Recomputed loss</span>
+                        <span><i class="swatch printed"></i>Printed in trade note (lots not itemized here)</span>
+                    </div>
+                </div>
+
+                <div class="appendix-sub" id="tieout">
+                    <h3>B. Trade results and account returns</h3>
+                    <p class="wide-p">A recomputed percentage is the gain or loss divided by cost, rounded half up to the nearest hundredth. <em>Printed</em> means the percentage is the one in the trade note because individual lot prices or sizes are not itemized here. A dash means no percentage is stated.</p>
+
+                    <div class="table-scroll">
+                        <table class="data tieout">
+                            <thead>
+                                <tr>
+                                    <th>Trade</th>
+                                    <th>Quarter</th>
+                                    <th class="r">Result</th>
+                                    <th class="r">On cost</th>
+                                    <th class="r">Share of net gain</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Nebius<span class="sub">Sold January 6 and February 5. Both dates are in Q1.</span></td>
+                                    <td>Q1</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num">+20.35%</td>
+                                    <td class="r num">11.00%</td>
+                                </tr>
+                                <tr>
+                                    <td>Archrock<span class="sub">Sold May 29. Includes dividends, so the whole net is marked on the sale. Cost is not stated, so no percentage on cost is shown.</span></td>
+                                    <td>Q2</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r muted">-</td>
+                                    <td class="r num">0.67%</td>
+                                </tr>
+                                <tr>
+                                    <td>Planet Labs, June sale<span class="sub">Sold June 16. Carried from 2025; separate from the July re-entry.</span></td>
+                                    <td>Q2</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num">+60.15%</td>
+                                    <td class="r num">17.33%</td>
+                                </tr>
+                                <tr>
+                                    <td>Amtech Systems<span class="sub">Bought June 15; sold June 29 to 30.</span></td>
+                                    <td>Q2</td>
+                                    <td class="r loss-text">Loss</td>
+                                    <td class="r num loss-text">−23.25%</td>
+                                    <td class="r num loss-text">−2.61%</td>
+                                </tr>
+                                <tr>
+                                    <td>Planet Labs, July re-entry<span class="sub">Bought at $30.83 on July 6; sold July 17.</span></td>
+                                    <td>Q3</td>
+                                    <td class="r loss-text">Loss</td>
+                                    <td class="r num loss-text">−31.12%</td>
+                                    <td class="r num loss-text">−3.66%</td>
+                                </tr>
+                                <tr>
+                                    <td>Regal Rexnord<span class="sub">Bought at $214.52 on July 13; sold at $174.52 on August 10.</span></td>
+                                    <td>Q3</td>
+                                    <td class="r loss-text">Loss</td>
+                                    <td class="r num loss-text">−18.65%</td>
+                                    <td class="r num loss-text">−4.19%</td>
+                                </tr>
+                                <tr>
+                                    <td>Covered calls<span class="sub">Three Definium $45 calls expired July 17, August 21, and September 18. Separate from the stock gain. No purchase cost, so no percentage on cost.</span></td>
+                                    <td>Q3</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r muted">-</td>
+                                    <td class="r num">6.04%</td>
+                                </tr>
+                                <tr>
+                                    <td>Anterix<span class="sub">Sold in July and across three September sales, all in Q3.</span></td>
+                                    <td>Q3</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num">+94.95%</td>
+                                    <td class="r num">31.62%</td>
+                                </tr>
+                                <tr>
+                                    <td>Definium Therapeutics<span class="sub">Sold August 24 to October 13. Basis includes MindMed lots. Call premium is the separate line above.</span></td>
+                                    <td>Q3 to Q4</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num">+173.54%</td>
+                                    <td class="r num">47.78%</td>
+                                </tr>
+                                <tr>
+                                    <td>Intel<span class="sub">Bought at $90.00 and $104.32; sold at $113.39 on October 6 and $98.28 on October 14.</span></td>
+                                    <td>Q4</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r num">+8.95%</td>
+                                    <td class="r num">3.95%</td>
+                                </tr>
+                                <tr>
+                                    <td>Palantir<span class="sub">Built in three lots, sold in two stages in November. Percentage is printed from the trade note.</span></td>
+                                    <td>Q4</td>
+                                    <td class="r loss-text">Loss</td>
+                                    <td class="r num loss-text">−3.36%<span class="sub">Printed</span></td>
+                                    <td class="r num loss-text">−1.48%</td>
+                                </tr>
+                                <tr>
+                                    <td>Oscar Health<span class="sub">Adds at $28.07, $29.98, $30.10, and $32.70. Sold at $25.98 on November 19. Percentage is printed from the trade note.</span></td>
+                                    <td>Q4</td>
+                                    <td class="r loss-text">Loss</td>
+                                    <td class="r num loss-text">−13.85%<span class="sub">Printed</span></td>
+                                    <td class="r num loss-text">−6.45%</td>
+                                </tr>
+                                <tr class="total">
+                                    <td>Net closed-trade result<span class="sub">Shares of the net realized gain add to 100%. Trade percentages on cost do not add.</span></td>
+                                    <td>2026</td>
+                                    <td class="r gain-text">Gain</td>
+                                    <td class="r muted">-</td>
+                                    <td class="r num">100%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h4 id="account-returns">Reported partnership account returns (as of November 20, 2026)</h4>
+                    <p class="wide-p">Every benchmark below is measured to the same November 20, 2026 date as the partnership account. Gaps versus SPY are in basis points. We do not imply a daily return history from two endpoints or compare across different dates.</p>
+
+                    <div class="table-scroll">
+                        <table class="data">
+                            <thead>
+                                <tr>
+                                    <th>Period (exact dates)</th>
+                                    <th class="r">Old Logan</th>
+                                    <th class="r">Account Benchmark</th>
+                                    <th class="r">SPY (TR)</th>
+                                    <th class="r">vs SPY</th>
+                                    <th class="r">Nasdaq (TR)</th>
+                                    <th class="r">Russell 2000 (TR)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Year to date<span class="sub">Jan 1, 2026 to Nov 20, 2026 (indexes from Dec 31, 2025 close)</span></td>
+                                    <td class="r num gain-text">+66.3%</td>
+                                    <td class="r num">+1.98%</td>
+                                    <td class="r num">+1.95%</td>
+                                    <td class="r num">+6,435 bp</td>
+                                    <td class="r num loss-text">−2.18%</td>
+                                    <td class="r num">+5.11%</td>
+                                </tr>
+                                <tr>
+                                    <td>One year<span class="sub">Nov 20, 2025 to Nov 20, 2026</span></td>
+                                    <td class="r num gain-text">+83.54%</td>
+                                    <td class="r muted">-</td>
+                                    <td class="r num">+6.85%</td>
+                                    <td class="r num">+7,669 bp</td>
+                                    <td class="r muted">-</td>
+                                    <td class="r muted">-</td>
+                                </tr>
+                                <tr>
+                                    <td>Total since Feb 7, 2025<span class="sub">Feb 7, 2025 to Nov 20, 2026</span></td>
+                                    <td class="r num gain-text">+115.99%</td>
+                                    <td class="r muted">-</td>
+                                    <td class="r num">+17.08%</td>
+                                    <td class="r num">+9,891 bp</td>
+                                    <td class="r muted">-</td>
+                                    <td class="r muted">-</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table-caption">Old Logan Capital rates are the unaudited partnership account returns as of November 20, 2026, the latest reported date (individual account excluded). Index figures are total return (dividends reinvested) measured to November 20, 2026; hyphens mark multi-period index figures not compiled to November 20 on this page. Separately, the 2025 Annual Letter reported a calendar 2025 return of +28.3% (first investment February 10, 2025; same-period S&amp;P 500 total return about 15.0%, full-year 2025 S&amp;P 500 total return +17.9%). Those gaps are 1,330 and 1,040 basis points.</p>
+                </div>
+
+                <div class="appendix-sub" id="ledger">
+                    <h3>C. Individual Trade Notes</h3>
+                    <p class="wide-p">Closed trades in the partnership account in 2026, plus Riskified (held into 2027 and excluded from realized results). Where a note has a grade, it is from 1 to 5 and a higher number is better: thesis is the idea, sizing is whether the buy fit the risk, and execution is whether we followed the plan.</p>
+
+                    <div class="ledger-controls">
+                        <fieldset class="filter-group">
+                            <legend>Filter trade notes</legend>
+                            <label><input id="f-all" type="radio" name="filter" checked>All (13)</label>
+                            <label><input id="f-gain" type="radio" name="filter">Gains (7)</label>
+                            <label><input id="f-loss" type="radio" name="filter">Losses (5)</label>
+                            <label><input id="f-open" type="radio" name="filter">Still holding (1)</label>
+                        </fieldset>
+                        <button type="button" class="toggle-all-btn" id="toggle-all" aria-expanded="false">Expand all notes</button>
+                    </div>
+
+                    <details class="ep gain" id="ep-dftx">
+                        <summary>
+                            <span class="ep-title">Definium Therapeutics <span class="ep-tag">Carried from 2025</span></span>
+                            <span class="num gain-text">Gain · +173.54%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Stock sold Aug 24 to Oct 13, 2026 | gain | +173.54% on cost | 47.78% of net realized gain | basis includes MindMed lots</p>
+                            <p>We’d owned some of these shares since the company was called MindMed. We still liked the clinical trial data, but after the release the rallies started stopping below the previous highs. The stock looked weaker than it had in prior weeks, and with the gain we already had, we thought it was time to start taking money off the table.</p>
+                            <p>When a winner starts to roll over, we’ll sometimes sell out-of-the-money calls while we still hold the shares. Here we collected premium while the stock was digesting the move, in exchange for giving up any upside above the strike on the shares we’d covered. We sold the stock in stages from August 24 to October 13. It was one of our best trades of the year, and we’d handle the exit the same way again. The stock result and the <a href="#ep-calls">call premium</a> are recorded separately.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep gain" id="ep-atex">
+                        <summary>
+                            <span class="ep-title">Anterix</span>
+                            <span class="num gain-text">Gain · +94.95%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Started Apr 17, added Apr 21 | sold part in Jul and the rest across three Sep sales | +94.95% on cost | 31.62% of net realized gain</p>
+                            <p>We thought the FCC’s move to open the 900 MHz band to broader broadband use could make Anterix’s licenses valuable enough to support a stock price about twice what we paid. We put on part of the position in April and bought the rest only after the stock cleared the levels we’d been watching.</p>
+                            <p>We’d buy it the same way. On the way out we were slow to act after the stock gave us a reason to leave. We sold part in July and the rest in September. Thesis 4, sizing 4, execution 3.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep gain" id="ep-pljune">
+                        <summary>
+                            <span class="ep-title">Planet Labs, June sale <span class="ep-tag">Carried from 2025</span></span>
+                            <span class="num gain-text">Gain · +60.15%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Sold Jun 16 | +60.15% on cost | 17.33% of net realized gain | position carried from 2025 | separate from July re-entry</p>
+                            <p>Going into 2025 we thought investors would start paying more attention to space. What made us comfortable taking a larger position in Planet Labs was that we could see the backlog and had enough detail on revenue to work out what the business might be worth on the back of an envelope. The stock moved much faster than we expected, and we got caught up watching it go. We sold the remaining position on June 16. Looking back, we would have taken more off in pieces while it was running.</p>
+                            <p>We’ve kept watching the company, but our view of management has changed. On June 5, with the shares near their highs and the company worth about $15 billion, Planet opened an <a href="https://www.sec.gov/Archives/edgar/data/1836833/000114036126024104/ny20075555x2_424b5.htm">at-the-market program for up to $1.5 billion in stock sales</a>. That was the amount it could sell, not the amount it raised that day. Raising money at a good price makes sense, but at that size we don’t think management was careful enough about what the dilution could mean for people who already owned shares.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep gain" id="ep-nbis">
+                        <summary>
+                            <span class="ep-title">Nebius <span class="ep-tag">Carried from 2025</span></span>
+                            <span class="num gain-text">Gain · +20.35%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Sold Jan 6 and Feb 5 | +20.35% on cost | 11.00% of net realized gain</p>
+                            <p>Nebius gave us a way to own part of the AI infrastructure buildout with a clear level where we’d get out if we were wrong. We thought the upside was worth that risk. We sold in two pieces, on January 6 and February 5, as planned. Taking some off first let us keep a position in case the stock kept going. We’d make those sales again.</p>
+                            <p>What bothers us is that we stopped looking at it after we sold. A similar setup came back shortly after the final sale, and the stock went on to make new highs. Looking back, there was another good trade there at roughly the same size. We’d just decided to get out, and we let that decision color how we looked at the next setup. If we’d never owned it, we probably would have taken a harder look.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep gain" id="ep-calls">
+                        <summary>
+                            <span class="ep-title">Covered calls <span class="ep-tag">3 Definium contracts</span></span>
+                            <span class="num gain-text">Gain</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Three Definium $45 calls | expired Jul 17, Aug 21, and Sep 18 | gain | 6.04% of net realized gain</p>
+                            <p>These are the <a href="#ep-dftx">Definium</a> calls we sold while the stock was digesting the trial results and we still owned the shares. All three expired. The premium is a gain, separate from the stock result, and has no purchase cost to turn into a percentage on cost.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep gain" id="ep-intc">
+                        <summary>
+                            <span class="ep-title">Intel</span>
+                            <span class="num gain-text">Gain · +8.95%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Bought at $90.00, then at $104.32 | sold at $113.39 on Oct 6 and $98.28 on Oct 14 | +8.95% on cost | 3.95% of net realized gain</p>
+                            <p>Intel had sold off hard, and we didn’t see a change in the business that explained the size of the drop. We liked the odds of a bounce. We weren’t buying it because we had a new long-term view of Intel.</p>
+                            <p>We bought at $90 and put a similar amount to work again at $104.32 once the rebound was underway. We sold the second lot first, then the original shares. Both sales were above what we paid. We’d take the trade again. Thesis 4, sizing 4, execution 4.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep gain" id="ep-aroc">
+                        <summary>
+                            <span class="ep-title">Archrock</span>
+                            <span class="num gain-text">Gain</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Started Feb 9, added Apr 1 | dividends reinvested | sold May 29 | gain | 0.67% of net realized gain</p>
+                            <p>When AI names were selling off, we wanted something in the account that didn’t need those stocks to turn around. Archrock is in natural gas compression and pays a dividend. We thought that business could help steady the book through the selloff.</p>
+                            <p>We started in February, added in April, and sold in May. It wasn’t a big winner, and we didn’t need it to be. It helped level things out during a stretch when other positions were a lot more volatile.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep loss" id="ep-pltr">
+                        <summary>
+                            <span class="ep-title">Palantir</span>
+                            <span class="num loss-text">Loss · −3.36%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Built in three lots | sold in two stages in Nov | −3.36% (printed) | −1.48% of net realized gain</p>
+                            <p>We liked Palantir’s exposure to AI in both government and commercial software. We also thought investors would start pricing in a political outcome ahead of the midterms. We underestimated how much the election would matter to the trade, and the market didn’t price it the way we expected.</p>
+                            <p>We built the position in three lots as the stock was moving our way. When it went against us, we sold in two pieces in November. We’d handle the exit the same way. What we’d rethink is how much of the case for owning it depended on what other investors would do before the election.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep loss" id="ep-asys">
+                        <summary>
+                            <span class="ep-title">Amtech Systems</span>
+                            <span class="num loss-text">Loss · −23.25%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Bought Jun 15 | sold Jun 29 to 30 | −23.25% on cost | −2.61% of net realized gain</p>
+                            <p>We’d missed the run in memory, and we were looking at where the spending might go next. Amtech was talking about work with a large cloud company just as money was going into advanced packaging. We bought in June thinking those orders could help turn the business around. Instead, Amtech’s growth slowed and the larger suppliers kept winning the business.</p>
+                            <p>We were out by the end of June. We’d make that sale again. What we wouldn’t do is buy a smaller company on the assumption that orders would make their way down to it. Thesis 2, execution 3.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep loss" id="ep-pljuly">
+                        <summary>
+                            <span class="ep-title">Planet Labs, July re-entry</span>
+                            <span class="num loss-text">Loss · −31.12%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Bought at $30.83 on Jul 6 | sold Jul 17 | −31.12% on cost | −3.66% of net realized gain | eleven days</p>
+                            <p>Three weeks after <a href="#ep-pljune">the June sale</a>, the pullback looked like a chance to get back into a stock we hadn’t ridden as far as we would have liked. We bought because it looked like the selling had let up. In hindsight, we were too quick to read a pause as the start of a rebound.</p>
+                            <p>Eleven days later there was still no bounce, and the stock had broken the levels and moving averages we were watching. We sold. We’d get out again under those conditions, but we’d want to see more from the stock before buying it back. Execution 3.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep loss" id="ep-rrx">
+                        <summary>
+                            <span class="ep-title">Regal Rexnord</span>
+                            <span class="num loss-text">Loss · −18.65%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Bought at $214.52 on Jul 13 | sold at $174.52 on Aug 10 | −18.65% on cost | −4.19% of net realized gain</p>
+                            <p>We were following the interest in SpaceX without owning it in this account, and we thought investors were starting to look toward robotics. We bought Regal Rexnord in July because we liked the business and thought more spending on automation would show up in its orders. Customers weren’t taking up robots as quickly as we’d expected, and manufacturers weren’t going to increase production on our timetable.</p>
+                            <p>We sold in August when the stock broke the moving averages we were watching. We’re still interested in robotics. What we got wrong here was when adoption would turn into orders for this particular company. Thesis 2, execution 3.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep loss" id="ep-oscr">
+                        <summary>
+                            <span class="ep-title">Oscar Health</span>
+                            <span class="num loss-text">Loss · −13.85%</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Buys at $28.07, $29.98, $30.10, and $32.70 | sold at $25.98 on Nov 19 | −13.85% (printed) | −6.45% of net realized gain</p>
+                            <p>Health insurers had a tailwind and Oscar’s chart gave us an entry we liked. We also thought a Democratic wave at the midterms would help the stock, and that investors would start pricing it in ahead of the vote. They didn’t.</p>
+                            <p>We added three times at higher prices even as the broader market was weakening. We usually add because the evidence has gotten better, and here it hadn’t. We’d consider the first buy again; the three adds are what we’d change. We got out after the stock broke $27.50, but the sale printed below the level we were using. Thesis 3, sizing 2, execution 3.</p>
+                        </div>
+                    </details>
+
+                    <details class="ep open" id="ep-rskd">
+                        <summary>
+                            <span class="ep-title">Riskified <span class="ep-tag">Held into 2027</span></span>
+                            <span class="muted">Still holding</span>
+                        </summary>
+                        <div class="inside">
+                            <p class="facts">Held into 2027 | excluded from realized results</p>
+                            <p>We still own Riskified. One risk we’re watching is what happens if widely used encryption can be broken at scale. For an online store, that could mean more stolen accounts and more orders placed with someone else’s information. The store still has to let good customers check out. Riskified helps merchants make that call and covers eligible chargebacks on the orders it approves. We think merchants will give Riskified more of that work if fraud gets harder to manage. If the losses don’t show up, or if merchants spend the money somewhere else, we’re wrong.</p>
+                        </div>
+                    </details>
+                </div>
+
+                <footer class="colophon">
+                    <p><strong>Old Logan Capital, 2026 Year-End Review, Public Edition.</strong></p>
+                    <p>All figures are unaudited and prepared from partnership brokerage activity. The individual account is excluded from every figure on this page. This public edition reports account returns as percentages, gaps versus benchmarks in basis points, and closed trades as a gain or a loss with the percentage on that trade’s own cost where available. Partnership dollar amounts, share counts, and position sizes are omitted. Those figures remain in the separate edition prepared for limited partners. Riskified is held into 2027 and is excluded from realized results. Reported account and benchmark returns are as of November 20, 2026, the latest reported date. This review is for informational purposes only and is not a tax return, Form 1099-B, net asset value statement, performance composite, or an offer to sell an interest.</p>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        (function () {
+            function openTradeFromHash(hash) {
+                if (!hash || hash.indexOf("#ep-") !== 0) return;
+                var allRadio = document.getElementById("f-all");
+                if (allRadio) allRadio.checked = true;
+                var target = document.querySelector(hash);
+                if (target && target.tagName === "DETAILS") {
+                    target.open = true;
+                }
+            }
+
+            document.querySelectorAll('a[href^="#ep-"]').forEach(function (link) {
+                link.addEventListener("click", function () {
+                    openTradeFromHash(link.getAttribute("href"));
+                });
+            });
+
+            window.addEventListener("hashchange", function () {
+                openTradeFromHash(window.location.hash);
+            });
+
+            if (window.location.hash) {
+                openTradeFromHash(window.location.hash);
+            }
+
+            var toggleBtn = document.getElementById("toggle-all");
+            if (toggleBtn) {
+                toggleBtn.addEventListener("click", function () {
+                    var notes = Array.prototype.slice.call(document.querySelectorAll("#ledger details.ep"));
+                    var visible = notes.filter(function (el) {
+                        return window.getComputedStyle(el).display !== "none";
+                    });
+                    var shouldOpen = visible.some(function (el) { return !el.open; });
+                    visible.forEach(function (el) { el.open = shouldOpen; });
+                    toggleBtn.textContent = shouldOpen ? "Collapse all notes" : "Expand all notes";
+                    toggleBtn.setAttribute("aria-expanded", String(shouldOpen));
+                });
+            }
+
+            window.addEventListener("beforeprint", function () {
+                document.querySelectorAll("details.ep").forEach(function (node) {
+                    node.open = true;
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
