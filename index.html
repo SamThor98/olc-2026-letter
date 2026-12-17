@@ -919,6 +919,58 @@
             a { color: inherit; text-decoration: none; }
         }
         @page { size: letter; margin: 0.6in; }
+            /* 2026-12 revision: summary card, compact chart, sources */
+        .summary-hero {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 44px;
+            font-weight: 500;
+            letter-spacing: -0.03em;
+            line-height: 1.05;
+            color: var(--forest);
+            margin: 2px 0 8px;
+        }
+        .summary-sub {
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--muted);
+            margin: 0 0 4px;
+            max-width: none;
+        }
+        .stack {
+            display: flex;
+            height: 16px;
+            margin: 14px 0 12px;
+            background: var(--cream-deep);
+        }
+        .stack span { display: block; height: 100%; }
+        .stack .s1, .sw.s1 { background: var(--forest); }
+        .stack .s2, .sw.s2 { background: #4F7A66; }
+        .stack .s3, .sw.s3 { background: #B9AE95; }
+        .sw {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            margin-right: 8px;
+        }
+        .bar-row .val small.pct {
+            display: block;
+            font-family: "DM Sans", system-ui, sans-serif;
+            font-size: 11.5px;
+            font-weight: 400;
+            color: var(--muted);
+            line-height: 1.3;
+        }
+        @media (min-width: 761px) {
+            .bar-row { grid-template-columns: 185px 1fr 132px; }
+        }
+        ol.src {
+            margin: 0 0 18px;
+            padding-left: 20px;
+            font-size: 14px;
+            line-height: 1.55;
+            color: var(--ink-soft);
+        }
+        ol.src li { margin: 0 0 6px; overflow-wrap: anywhere; }
     </style>
 </head>
 <body>
@@ -941,7 +993,7 @@
             <div class="wrap">
                 <div class="masthead-meta">
                     <span class="firm">Old Logan Capital, Partnership Account</span>
-                    <span class="date">Year-End 2026</span>
+                    <span class="date">December 16, 2026</span>
                 </div>
                 <h1>2026 Year-End Review</h1>
                 <p class="subtitle">Closed trades, reported account returns, and how we made our decisions in 2026.</p>
@@ -951,15 +1003,9 @@
         <div class="letter-opening">
             <div class="wrap">
                 <p class="salutation">Dear Partners,</p>
-
-                <p>This review covers the Old Logan Capital partnership account for 2026. Every figure on this page is from the partnership account. The individual account is excluded throughout, and Riskified, which we are holding into 2027, sits outside our realized results.</p>
-
+                <p>This review covers the Old Logan Capital partnership account for 2026. Every figure about our own results on this page is from the partnership account. The individual account is excluded throughout, and Riskified, which we are holding into 2027, sits outside our realized results. We do not plan any more orders before year-end, so the closed-trade results in this review are final for 2026.</p>
                 <p>Fourteen closed trades produced $20,986.17 in realized gains from purchase through sale, including dividends and recorded trading fees. The partnership account reported a +66.3% year-to-date rate of return as of November 20, compared with +1.98% for the account’s printed benchmark and +1.95% for SPY. Realized dollars on closed trades and the reported return on the account measure different things, so we keep them separate throughout this letter.</p>
-
-                <p>Definium Therapeutics stock ($10,027.56) and Anterix ($6,635.63) accounted for $16,663.19, or about 79% of the $20,986.17 in realized gains. Much of the dollar gain also came from positions carried into the year: Definium, the June Planet Labs sale, and Nebius were held coming out of 2025 and produced $15,973.23 when sold in 2026. Trades opened and closed in 2026 netted $5,012.94.</p>
-
                 <p>The numbers show how the trades ended, not which decisions we’d repeat. We made money on Anterix and still think we sold too slowly. We lost money on Amtech and would get out the same way again. Below, we answer four questions in order: what drove the result, how we made decisions, where we got it wrong, and what we’re watching in 2027. You should be able to read the whole year here without opening a single trade note, and check every calculation in the <a href="#appendix">appendix</a> if you want to.</p>
-
                 <p class="signature">The Partners at Old Logan Capital</p>
             </div>
         </div>
@@ -972,34 +1018,16 @@
                 </div>
                 <div class="summary-grid">
                     <div>
-                        <p class="summary-col-title">Realized Gains (14 Closed Trades)</p>
+                        <p class="summary-col-title">Net realized gain · 14 closed trades</p>
+                        <div class="summary-hero">$20,986.17</div>
+                        <p class="summary-sub">Purchase through exit, including dividends and recorded trading fees. This is a closed-trade total, not an account return.</p>
+                        <div class="stack" role="img" aria-label="Definium stock 47.78%, Anterix 31.62%, other twelve trades 20.60% of the net realized gain"><span class="s1" style="width:47.78%"></span><span class="s2" style="width:31.62%"></span><span class="s3" style="width:20.60%"></span></div>
                         <ul class="kv-list">
-                            <li class="total-row">
-                                <span class="label"><strong>Net realized gain</strong></span>
-                                <span class="val big">$20,986.17</span>
-                            </li>
-                            <li>
-                                <span class="label">Definium stock + Anterix (~79%)</span>
-                                <span class="val">$16,663.19</span>
-                            </li>
-                            <li>
-                                <span class="label">Other 12 closed trades</span>
-                                <span class="val">$4,322.98</span>
-                            </li>
-                            <li>
-                                <span class="label">Carried in from 2025 (3 positions)</span>
-                                <span class="val">$15,973.23</span>
-                            </li>
-                            <li>
-                                <span class="label">Opened &amp; closed in 2026</span>
-                                <span class="val">$5,012.94</span>
-                            </li>
-                            <li>
-                                <span class="label">Realized losses (5 trades, incl. above)</span>
-                                <span class="val loss-text">−$3,859.72</span>
-                            </li>
+<li><span class="label"><i class="sw s1"></i>Definium stock</span><span class="val">$10,027.56 · 47.78%</span></li>
+<li><span class="label"><i class="sw s2"></i>Anterix</span><span class="val">$6,635.63 · 31.62%</span></li>
+<li><span class="label"><i class="sw s3"></i>Other 12 trades</span><span class="val">$4,322.98 · 20.60%</span></li>
                         </ul>
-                        <p class="mini-note">Purchase through exit, including dividends and recorded trading fees. Not an account return. Riskified (held into 2027) is excluded.</p>
+                        <p class="mini-note">Carried in from 2025: $15,973.23 across three positions. Opened and closed in 2026: $5,012.94. Riskified is held into 2027 and excluded.</p>
                     </div>
                     <div>
                         <p class="summary-col-title">Reported Account Returns (as of Nov 20)</p>
@@ -1032,7 +1060,7 @@
                         <p class="mini-note">As of November 20, 2026, YTD total returns were SPY +1.95%, Nasdaq Composite −2.18%, and Russell 2000 +5.11%. Calendar 2025 partnership return was +28.3% per the 2025 Annual Letter.</p>
                     </div>
                 </div>
-                <p class="summary-footnote">Realized gains ($20,986.17) measure closed-trade dollars from purchase through exit and do not state a capital base. Reported account returns (+66.3% YTD) reflect partnership account performance as of November 20, the latest reported date. Individual trade returns (gain divided by each trade’s own cost) do not add and are itemized in <a href="#returns">Appendix B</a> and <a href="#tieout">Appendix C</a>.</p>
+                <p class="summary-footnote">Realized gains and account returns measure different things. The gain above covers closed trades only. The account returns are reported partnership results through November 20, 2026, the latest reported date. Trade percentages divide each gain by that trade’s own cost, do not add, and are itemized in <a href="#returns">Appendix B</a> and <a href="#tieout">Appendix C</a>.</p>
             </aside>
         </div>
 
@@ -1040,83 +1068,29 @@
             <div class="wrap">
                 <div class="section-rule">
                     <h2>What drove the result?</h2>
-
-                    <p>Definium Therapeutics stock was our largest contributor at $10,027.56 (+173.54% on cost), and Anterix was second at $6,635.63 (+94.95% on cost). Together, those two stocks made $16,663.19, about 79% of the $20,986.17 in realized gains. Without Definium stock, the other thirteen closed trades earned $10,958.61. Without Anterix, the other thirteen earned $14,350.54. Without both, the remaining twelve trades still netted $4,322.98. The rest of the book made money, and those two positions made most of it.</p>
-
-                    <p>Three of the positions sold this year were carried in from 2025: Definium Therapeutics, the June Planet Labs sale, and Nebius. Planet Labs and Definium also had purchases in 2026, and the cost below is the basis of the shares sold. Because those shares were bought earlier, their gains include price movement from before 2026. Together, the three carried-in positions produced $15,973.23 on $23,166.25 of basis. Trades opened and closed entirely within 2026 earned $5,012.94 ($15,973.23 + $5,012.94 = $20,986.17). Both belong in the result.</p>
-
-                    <h3>Positions carried into 2026</h3>
-                    <div class="table-scroll">
-                        <table class="data">
-                            <thead>
-                                <tr>
-                                    <th>Position sold in 2026</th>
-                                    <th>Sale details</th>
-                                    <th class="r">Purchase cost</th>
-                                    <th class="r">Net proceeds</th>
-                                    <th class="r">Realized gain</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Definium Therapeutics<span class="sub">Includes MindMed lots and 2026 purchases; stock only</span></td>
-                                    <td>425.15 shares, Aug 24 to Oct 13</td>
-                                    <td class="r num">$5,778.27</td>
-                                    <td class="r num">$15,805.83</td>
-                                    <td class="r num gain-text">+$10,027.56</td>
-                                </tr>
-                                <tr>
-                                    <td>Planet Labs, June sale<span class="sub">Position carried into June; separate from July re-entry</span></td>
-                                    <td>351 shares, June 16</td>
-                                    <td class="r num">$6,048.08</td>
-                                    <td class="r num">$9,685.82</td>
-                                    <td class="r num gain-text">+$3,637.74</td>
-                                </tr>
-                                <tr>
-                                    <td>Nebius<span class="sub">Carried from 2025</span></td>
-                                    <td>169.004 shares, Jan 6 &amp; Feb 5</td>
-                                    <td class="r num">$11,339.90</td>
-                                    <td class="r num">$13,647.83</td>
-                                    <td class="r num gain-text">+$2,307.93</td>
-                                </tr>
-                                <tr class="total">
-                                    <td>Total carried-in positions</td>
-                                    <td>3 positions</td>
-                                    <td class="r num">$23,166.25</td>
-                                    <td class="r num">$39,139.48</td>
-                                    <td class="r num gain-text">+$15,973.23</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <p class="table-caption">Purchase cost is the basis of the shares sold. The July Planet Labs re-entry (−$767.63) was opened and closed in July and sits inside the $5,012.94 from 2026-opened trades.</p>
-
-                    <h3>Across the rest of the book</h3>
-                    <p>Grouped into twelve ledger lines (counting the three expired Definium covered calls as one net), seven winning lines earned $24,845.89 and five losing lines cost −$3,859.72. Outside Definium stock and Anterix, the June Planet Labs sale added $3,637.74 (+60.15%), Nebius added $2,307.93 (+20.35%), three expired Definium $45 covered calls brought in $1,267.99 in premium, Intel added $829.32 (+8.95%) on a short-term rebound, and Archrock added $139.72 including dividends while steadying the account during an AI selloff. Individual losses ranged from $309.88 on Palantir to $1,353.70 on Oscar Health.</p>
-
-                    <div class="contrib-block" aria-label="Realized gain or loss by position on a single scale">
+                    <p>Two positions did most of the work: Definium, which began as MindMed shares we had carried in, and Anterix, which we built in April. The rest of the book made money too, and each of the five losing lines was small next to the two biggest winners. What we did on each is in the next section.</p>
+                    <p>Three of the positions we sold this year were carried in from 2025: Definium, the June Planet Labs sale, and Nebius. Their gains include price movement from before 2026, so they say as much about what we held coming into the year as about what we bought in it. The split between carried-in and 2026-opened trades is in the summary above.</p>
+                    <div class="contrib-block">
                         <div class="contrib-head">
-                            <span>Realized gain or loss by line</span>
-                            <span class="kicker">One scale, longest bar is Definium ($10,027.56)</span>
+                            <span>Net realized gain by line</span>
+                            <span class="kicker">Longest bar is Definium. Small figures are the percent on each trade’s own cost.</span>
                         </div>
                         <div class="bars">
-                            <div class="bar-row"><div class="name">Definium stock <small>(DFTX)</small></div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val num gain-text">+$10,027.56</div></div>
-                            <div class="bar-row"><div class="name">Anterix <small>(ATEX)</small></div><div class="track"><div class="fill" style="width:66.17%"></div></div><div class="val num gain-text">+$6,635.63</div></div>
-                            <div class="bar-row"><div class="name">Planet Labs, June <small>(PL)</small></div><div class="track"><div class="fill" style="width:36.28%"></div></div><div class="val num gain-text">+$3,637.74</div></div>
-                            <div class="bar-row"><div class="name">Nebius <small>(NBIS)</small></div><div class="track"><div class="fill" style="width:23.02%"></div></div><div class="val num gain-text">+$2,307.93</div></div>
-                            <div class="bar-row"><div class="name">Covered calls <small>(3 DFTX calls)</small></div><div class="track"><div class="fill" style="width:12.65%"></div></div><div class="val num gain-text">+$1,267.99</div></div>
-                            <div class="bar-row"><div class="name">Intel <small>(INTC)</small></div><div class="track"><div class="fill" style="width:8.27%"></div></div><div class="val num gain-text">+$829.32</div></div>
-                            <div class="bar-row"><div class="name">Archrock <small>(AROC)</small></div><div class="track"><div class="fill" style="width:1.39%"></div></div><div class="val num gain-text">+$139.72</div></div>
-                            <div class="bar-row"><div class="name">Palantir <small>(PLTR)</small></div><div class="track"><div class="fill loss" style="width:3.09%"></div></div><div class="val num loss-text">−$309.88</div></div>
-                            <div class="bar-row"><div class="name">Amtech Systems <small>(ASYS)</small></div><div class="track"><div class="fill loss" style="width:5.47%"></div></div><div class="val num loss-text">−$548.35</div></div>
-                            <div class="bar-row"><div class="name">Planet Labs, July <small>(PL)</small></div><div class="track"><div class="fill loss" style="width:7.66%"></div></div><div class="val num loss-text">−$767.63</div></div>
-                            <div class="bar-row"><div class="name">Regal Rexnord <small>(RRX)</small></div><div class="track"><div class="fill loss" style="width:8.78%"></div></div><div class="val num loss-text">−$880.16</div></div>
-                            <div class="bar-row"><div class="name">Oscar Health <small>(OSCR)</small></div><div class="track"><div class="fill loss" style="width:13.5%"></div></div><div class="val num loss-text">−$1,353.70</div></div>
+                            <div class="bar-row"><div class="name">Definium stock <small>(DFTX)</small></div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val num gain-text">+$10,027.56<small class="pct">+173.54% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Anterix <small>(ATEX)</small></div><div class="track"><div class="fill" style="width:66.17%"></div></div><div class="val num gain-text">+$6,635.63<small class="pct">+94.95% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Planet Labs, June <small>(PL)</small></div><div class="track"><div class="fill" style="width:36.28%"></div></div><div class="val num gain-text">+$3,637.74<small class="pct">+60.15% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Nebius <small>(NBIS)</small></div><div class="track"><div class="fill" style="width:23.02%"></div></div><div class="val num gain-text">+$2,307.93<small class="pct">+20.35% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Covered calls <small>(3 DFTX calls)</small></div><div class="track"><div class="fill" style="width:12.65%"></div></div><div class="val num gain-text">+$1,267.99<small class="pct">premium</small></div></div>
+                            <div class="bar-row"><div class="name">Intel <small>(INTC)</small></div><div class="track"><div class="fill" style="width:8.27%"></div></div><div class="val num gain-text">+$829.32<small class="pct">+8.95% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Archrock <small>(AROC)</small></div><div class="track"><div class="fill" style="width:1.39%"></div></div><div class="val num gain-text">+$139.72<small class="pct">incl. dividends</small></div></div>
+                            <div class="bar-row"><div class="name">Palantir <small>(PLTR)</small></div><div class="track"><div class="fill loss" style="width:3.09%"></div></div><div class="val num loss-text">−$309.88<small class="pct">−3.36% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Amtech Systems <small>(ASYS)</small></div><div class="track"><div class="fill loss" style="width:5.47%"></div></div><div class="val num loss-text">−$548.35<small class="pct">−23.25% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Planet Labs, July <small>(PL)</small></div><div class="track"><div class="fill loss" style="width:7.66%"></div></div><div class="val num loss-text">−$767.63<small class="pct">−31.12% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Regal Rexnord <small>(RRX)</small></div><div class="track"><div class="fill loss" style="width:8.78%"></div></div><div class="val num loss-text">−$880.16<small class="pct">−18.65% on cost</small></div></div>
+                            <div class="bar-row"><div class="name">Oscar Health <small>(OSCR)</small></div><div class="track"><div class="fill loss" style="width:13.5%"></div></div><div class="val num loss-text">−$1,353.70<small class="pct">−13.85% on cost</small></div></div>
                         </div>
-                        <p class="contrib-foot">Partnership account, 2026. Individual account excluded. Covered calls are three expired $45 Definium calls recorded as one net. Riskified is held into 2027 and is excluded.</p>
+                        <p class="contrib-foot">Partnership account, 2026. Individual account excluded. Seven winning lines and five losing lines, with the three Definium covered calls shown as one line. Percentages divide each trade’s gain by its own cost, so they do not add to the total. The calls and Archrock have no stated cost basis in the trade notes. Riskified is held into 2027 and excluded. Cost and proceeds for every line are in <a href="#tieout">Appendix C</a>.</p>
                     </div>
-
-                    <p>To keep the numbers distinct: the $20,986.17 above is realized profit on closed trades, not an investor’s percentage return, and this review does not state the capital base those dollars were earned on. Separately, the partnership account reported +66.3% year to date as of November 20 (+83.54% over one year and +115.99% since February 7, 2025). Individual trade percentages, such as Definium’s +173.54% or Oscar’s −13.85%, divide each trade’s gain by its own cost and do not add. All three appear in the appendix with full calculations.</p>
                 </div>
             </div>
         </section>
@@ -1206,39 +1180,35 @@
             <div class="wrap">
                 <div class="section-rule">
                     <h2>What are we watching in 2027?</h2>
+                    <p>The mistakes above are the ones we want 2027 to be built around. We are not naming new stocks here. We start with where the market stands and what we are doing about it, then the themes we are watching.</p>
 
-                    <p>The mistakes above are the ones we want 2027 to be built around. We’re not naming new stocks here. We want to spend more time on a few themes, and we want the next buy to wait on evidence we can check.</p>
+                    <h3>Where the market stands</h3>
+                    <p>As of the December 16 close, all four major U.S. indexes are in correction territory, 10% to 15% below their record closes: the S&amp;P 500 is 10.8% below its October 6 record, the Dow 11.8%, the Nasdaq Composite 15.0%, and the Russell 2000 15.1% (<a href="https://flashfinanceusa.com/stock-market-corrections/" target="_blank" rel="noopener noreferrer">Flash Finance USA</a>, <a href="https://historyofmarket.com/sp500/all-time-high/" target="_blank" rel="noopener noreferrer">History of Market</a>). Most of the year’s gains are gone. The Dow and the Nasdaq briefly turned negative for 2026 this week, and at the December 16 close the Dow was down 0.3% for the year, the Nasdaq up 0.9%, and the S&amp;P 500 up 1.9%, after being up more than 14% at its early-October high (<a href="https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html" target="_blank" rel="noopener noreferrer">CNBC</a>, <a href="https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" target="_blank" rel="noopener noreferrer">CNBC live data</a>).</p>
+                    <p>Breadth is weak too. Of the eleven S&amp;P 500 sector ETFs, only Health Care and Consumer Staples are clearly above their 200-day moving averages, and Real Estate is only barely above it (<a href="https://movingaveragealerts.com/below-200-day/" target="_blank" rel="noopener noreferrer">Moving Average Alerts</a>, <a href="https://techanalyzer.pro/en/stocks/etf" target="_blank" rel="noopener noreferrer">TechAnalyzer</a>). Those two are the sectors where money goes when investors are skeptical and defensive. Fidelity’s research attributes this fall’s strength in staples to flows out of AI-related stocks rather than better fundamentals (<a href="https://institutional.fidelity.com/advisors/insights/spotlights/equity-sector-performance-outlook/consumer-staples-sector" target="_blank" rel="noopener noreferrer">Fidelity</a>, <a href="https://www.fidelity.com.sg/articles/analysis-and-research/2026-11-06-ais-reality-check-our-research-teams-view-on-technology-volatility-1794192784073" target="_blank" rel="noopener noreferrer">Fidelity Singapore</a>). They are not strong enough on their own to drive the next bull market.</p>
+                    <p>The Federal Reserve raised its target range on December 9, its second increase of the year, and the median projection calls for two more quarter-point increases in 2027 (<a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" target="_blank" rel="noopener noreferrer">Federal Reserve</a>, <a href="https://www.investing.com/news/economy-news/fed-policymakers-see-two-more-rate-hikes-in-2027-forecasts-show-5077190" target="_blank" rel="noopener noreferrer">Reuters</a>). Pair that with the ongoing war with Iran, which is still disrupting shipping through the Strait of Hormuz (<a href="https://www.federatedhermes.com/insights/is-the-oil-price-spike-running-out-of-gas" target="_blank" rel="noopener noreferrer">Federated Hermes</a>, <a href="https://www.inc.com/phil-rosen/oil-prices-stock-market-outlook-inflation-investors/91451868" target="_blank" rel="noopener noreferrer">Inc.</a>), and inflation that remains well above target, with PCE running at 3.8% in October and core at 3.3% (<a href="https://www.usbank.com/investing/financial-perspectives/market-news/federal-reserve-interest-rate.html" target="_blank" rel="noopener noreferrer">U.S. Bank</a>), and people want answers.</p>
+                    <p>Heading into the new year we remain defensive, holding a lot of cash until the market starts forming higher lows again. Until then, we are in prove-it mode.</p>
 
-                    <h3>Robotics</h3>
-                    <p>Robotics is one of those themes. With <a href="#ep-rrx">Regal Rexnord</a>, we thought more customers were ready to put robots to work than actually were, and we were early on what that would mean for orders. The <a href="https://www.automate.org/robotics/news/north-american-robot-orders-increase-24-8-in-third-quarter-of-2026" target="_blank" rel="noopener noreferrer">Association for Advancing Automation’s Q3 2026 data</a> shows how uneven that demand still is. North American robot orders rose 24.8% from a year earlier, but the increase came from semiconductors (+97.6%), auto parts suppliers (+90.4%), and pharma (+38.7%). Food and consumer goods fell 23.7%.</p>
-
-                    <p>That split is why we’re skeptical of how quickly the market expects humanoid robots to show up. It reminds us of the COVID-era EV trade, when investors assumed full battery-electric vehicles would take over and hybrids would barely matter. Buyers wanted a practical middle ground instead. By Q3 2026, <a href="https://www.urbanscience.com/resources/q3-2026-us-ev-sales-report-hybrids-sustain-electrified-share/" target="_blank" rel="noopener noreferrer">hybrids accounted for nearly two-thirds of U.S. electrified vehicle sales</a>, while pure EV share stalled.</p>
-
-                    <p>We think robotics will take a similar path. A humanoid walking around a living room is still an uncomfortable idea for most people, and the job is harder than a factory demo makes it look. A home has stairs, pets, kids, uneven rugs, changing light, and things that bend or break, like laundry and glassware. The machine has to keep its balance, grip without crushing, and run for hours without falling. A repeatable factory task is a much smaller problem.</p>
-
-                    <p>Until that home training data exists, we think the nearer opportunity is collaborative robots, or cobots, and other task-specific machines that help people inside a structured workplace. <a href="https://www.automate.org/robotics/news/north-american-robot-orders-increase-24-8-in-third-quarter-of-2026" target="_blank" rel="noopener noreferrer">A3 reported that cobot orders jumped 56% in Q3 2026</a>. This time we want to know who’s already buying, whether suppliers can deliver fast enough, and when those orders are likely to show up at a company we’d actually own.</p>
-
-                    <h3>AI buildout debt</h3>
-                    <p>We’re also watching how the AI buildout is being paid for. <a href="https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3669955" target="_blank" rel="noopener noreferrer">S&amp;P Global Ratings</a> estimates that capital spending across the six largest U.S. builders will approach $1.5 trillion in 2027, triple 2025 levels. Nearly $600 billion of debt was raised in 2026 alone. <a href="https://www.morningstar.com/markets/morningstar-dbrs-strong-demand-keeps-hyperscalers-buildout-mode" target="_blank" rel="noopener noreferrer">Morningstar DBRS</a> projects another $220 billion to $300 billion of hyperscaler bond issuance in 2027. <a href="https://www.janushenderson.com/en-us/investor/article/how-does-the-ai-capex-cycle-pay-for-itself/" target="_blank" rel="noopener noreferrer">Janus Henderson</a> estimates the industry will need more than $2 trillion of annual AI revenue by 2030 just to earn a 15% return on the capital going in.</p>
-
-                    <p>That mix of cash and debt matters if the revenue comes in slower than expected. As <a href="https://www.pimco.com/us/en/insights/the-credit-market-lens-in-a-slower-ai-buildout-who-captures-the-scarcity-premium" target="_blank" rel="noopener noreferrer">PIMCO’s credit research</a> notes, the large cloud companies can absorb a delay in construction or in getting paid for the new capacity. Leveraged data-center operators and borrowers backed by GPUs have much less room. In 2027 we want to separate the companies paying for this from cash on the balance sheet from the ones relying on debt, and we want to watch credit spreads for early signs that spending is starting to slow.</p>
-
-                    <h3>Unpriced political outcomes</h3>
-                    <p>We also want to be more careful with trades that depend on an election. In <a href="#ep-oscr">Oscar Health</a> and <a href="#ep-pltr">Palantir</a>, we expected investors to start pricing in a midterm outcome ahead of the November vote. They didn’t. <a href="https://www.man.com/insights/views-from-the-floor-2026-27-Oct" target="_blank" rel="noopener noreferrer">Man Group noted in late October</a> that equity markets largely would not pay up for a political outcome before the votes were counted. <a href="https://www.bny.com/assets/investments/imemea/articles/pdf/US-Midterms-2026-Key-Policy-and-Market-Considerations.pdf" target="_blank" rel="noopener noreferrer">BNY’s policy analysis</a> makes a related point. If control in Washington is divided, healthcare subsidies, defense budgets, and tariff changes are more likely to move through 2027 debt-ceiling and spending fights than through a sudden move after the election.</p>
-
-                    <p>Next time we won’t treat an election date as a reason to own a stock by itself. We want to see a budget that has been enacted, a rule that has been signed, or a company revising its guidance before we put money behind a policy idea.</p>
-
-                    <h3>AI cryptanalysis and post-quantum upgrades</h3>
-                    <p>Late in 2026 we also saw how fast a cryptography headline can move prices. Rumors that a frontier AI lab had broken 2048-bit RSA encryption landed alongside Anthropic’s theoretical papers on lattice cryptography and a December 2 warning from the NSA, CISA, and ONCD telling national security operators to speed up the move to post-quantum encryption. Bitcoin fell roughly 7%. IonQ rose 20% in a single session, and Quantinuum rose 65% on the week.</p>
-
-                    <p>The independent Cryptography Incident Review Group was much calmer. RSA-2048 has not been broken. The new attacks still need impractical key sizes or large quantum computers that do not exist yet. The episode still matters for 2027, because AI is shortening the time it takes to attack a cipher, and companies are starting to treat post-quantum upgrades as a current budget item rather than a distant compliance project. After <a href="#ep-asys">Amtech Systems</a>, we don’t want to chase quantum hardware names on a headline. We want to see federal mandates and enterprise upgrades show up as booked revenue at cybersecurity, public-key infrastructure, and networking companies.</p>
-
-                    <p>One habit we can change right away is to keep watching a name after we sell it. We followed our plan getting out of <a href="#ep-nbis">Nebius</a>, then missed a setup we’d have looked at seriously if we hadn’t just owned the stock.</p>
-
+                    <h3>Cybersecurity and the AI question</h3>
+                    <p>The biggest theme we are watching is the sudden strength of cybersecurity and its role as AI gets out of hand. It has been the one area of technology that has continued to hold up through this pullback. In early December the Global X Cybersecurity ETF (BUG) was up about 82% for the year, and since the semiconductor index peaked on June 22, that index had fallen almost 40% while BUG had risen 67% (<a href="https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-ai-winners-hacks-105203875.html" target="_blank" rel="noopener noreferrer">Bloomberg</a>). Through December 11, nine of the ten best-performing S&amp;P 500 stocks in December were cybersecurity or cybersecurity-adjacent names. That strength is expensive: Palo Alto Networks trades at about 97 times forward earnings and Cloudflare at 181 times (<a href="https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html" target="_blank" rel="noopener noreferrer">CNBC</a>).</p>
+                    <p>Late in 2026 we also saw how fast a cryptography headline can move prices. In late November, rumors spread that a frontier AI lab had broken 2048-bit RSA encryption (<a href="https://www.ionq.com/blog/ai-quantum-and-the-changing-landscape-of-cryptographic-security" target="_blank" rel="noopener noreferrer">IonQ</a>). On November 30, Anthropic published research on a quantum algorithm aimed at the lattice cryptography behind the new post-quantum standards (<a href="https://cirg.org/statements/1/" target="_blank" rel="noopener noreferrer">CIRG</a>). On December 2 the NSA advised owners of national security systems to speed up their move to post-quantum cryptography, and in a joint statement the NSA, CISA, and the Office of the National Cyber Director said they did not see an immediate and widespread threat (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA</a>, <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener noreferrer">CISA</a>). On December 3, IonQ closed up 20% and Bitcoin fell more than 11% (<a href="https://www.techtimes.com/articles/332239/20261205/post-quantum-encryption-ionq-jumps-20-bitcoin-sinks-11-nsa-warns-then-sees-no-immediate-threat.htm" target="_blank" rel="noopener noreferrer">Tech Times</a>); Bitcoin was down about 15% over 48 hours by December 4 (<a href="https://www.reuters.com/5f374b32b07b/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/" target="_blank" rel="noopener noreferrer">Reuters</a>), and Quantinuum rose 65% from the November 27 close to the December 3 close (<a href="https://www.fool.com/coverage/market-movers/2026/12/04/why-quantinuum-stock-surged-65-this-week/" target="_blank" rel="noopener noreferrer">Motley Fool</a>).</p>
+                    <p>The independent Cryptography Incident Review Group, made up of 21 cryptographers, was calmer. It judged the published attack far from practical and dependent on large quantum computers that do not exist yet (<a href="https://cirg.org/statements/1/" target="_blank" rel="noopener noreferrer">CIRG</a>). The Financial Times reported that the separate AI discoveries behind the NSA advisory did not break RSA-2048 (<a href="https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption" target="_blank" rel="noopener noreferrer">Decrypt</a>), and IonQ’s security team said on December 2 that there was no published evidence that RSA-2048 had been broken (<a href="https://www.ionq.com/blog/ai-quantum-and-the-changing-landscape-of-cryptographic-security" target="_blank" rel="noopener noreferrer">IonQ</a>). The episode still matters for 2027. The disclosures suggest AI could threaten existing cryptography sooner than expected, and the NSA requires new commercial national security systems to support quantum-resistant algorithms by 2027 (<a href="https://www.nsa.gov/cybersecurity/post-quantum-cryptography-resource-hub/" target="_blank" rel="noopener noreferrer">NSA</a>). Gartner expects security spending to rise over time as companies upgrade (<a href="https://www.cnbc.com/2026/12/09/ai-hacking-encryption-cybersecurity-stocks.html" target="_blank" rel="noopener noreferrer">CNBC</a>). After <a href="#ep-asys">Amtech Systems</a>, we do not want to chase quantum hardware on a headline. We want to see mandates and enterprise upgrades show up as booked revenue at cybersecurity, public-key infrastructure, and networking companies.</p>
                     <div class="editorial-box amber">
-                        <h4>Holding into 2027: Riskified</h4>
-                        <p>We still own Riskified and plan to hold it into 2027, so it is kept outside the $20,986.17 realized total. One risk we’re watching is what happens if widely used encryption can be broken at scale. For an online store, that could mean more stolen accounts and more orders placed with someone else’s information, while the store still has to let good customers check out. Riskified helps merchants make that call and covers eligible chargebacks on the orders it approves. We think merchants will give Riskified more of that work if fraud gets harder to manage. If the losses don’t show up, or if merchants spend the money somewhere else, we’re wrong. (<a href="#ep-rskd">Riskified note</a>)</p>
+                        <h4>Why <a href="#ep-rskd">Riskified</a> belongs in this conversation</h4>
+                        <p>Riskified (<a href="https://www.riskified.com/chargeback-guarantee/" target="_blank" rel="noopener noreferrer">chargeback guarantee</a>) approves online orders and guarantees that approved orders will not be charged back. A company in that business is exposed to AI-generated fraud: if cheaper AI tools help bad actors defeat its models, it pays the cost. Riskified is held into 2027 and is not part of the $20,986.17 realized total. It is a holding that depends on AI getting more dangerous without getting out of control.</p>
                     </div>
+
+                    <h3>How we will find the next longs</h3>
+                    <p>Other than that, we continue to look at stocks showing relative strength during this downturn, for when the environment is favorable again and we can take longs. The stocks holding up best tend to be the next bull run’s big winners. That is a pattern, not a guarantee. One asset manager’s study of six major declines in Indian equities reported that about 69% of stocks that held flat or fell less than 10% through a decline of more than 10% went on to gain 100% or more in the rebound (<a href="https://stallionasset.com/blog/why-do-we-need-to-find-the-best-stocks-in-a-bear-market" target="_blank" rel="noopener noreferrer">Stallion Asset</a>). The study is the manager’s own, it is not a U.S. study, and it is open to hindsight bias.</p>
+
+                    <h3>Also on the list</h3>
+                    <p><strong>Robotics.</strong> With <a href="#ep-rrx">Regal Rexnord</a> we expected customers to put robots to work faster than they did. North American robot orders rose 24.8% from a year earlier in the third quarter, led by semiconductors (+97.6%), auto parts suppliers (+90.4%), and pharmaceuticals (+38.7%), while food and consumer goods fell 23.7% (<a href="https://www.automate.org/robotics/news/north-american-robot-orders-increase-24-8-in-third-quarter-of-2026" target="_blank" rel="noopener noreferrer">A3</a>). We are skeptical of how quickly the market expects humanoid robots to arrive. It reminds us of the pandemic-era EV trade: by the third quarter, hybrids were about two-thirds of electrified vehicle sales for the year to date, while battery-electric sales fell 40.9% from a year earlier (<a href="https://www.urbanscience.com/resources/q3-2026-us-ev-sales-report-hybrids-sustain-electrified-share/" target="_blank" rel="noopener noreferrer">Urban Science</a>). A home is a much harder place for a robot than a factory, so we think the nearer opportunity is collaborative robots, whose orders rose 56% in the quarter (<a href="https://www.automate.org/robotics/news/north-american-robot-orders-increase-24-8-in-third-quarter-of-2026" target="_blank" rel="noopener noreferrer">A3</a>), and other task-specific machines in structured workplaces. We want to know who is already buying, whether suppliers can deliver, and when orders show up at a company we would own.</p>
+                    <p><strong>AI buildout debt.</strong> <a href="https://www.spglobal.com/ratings/en/regulatory/article/outlook-2027-will-ai-returns-catch-up-with-hyperscalers-investments-and-which-segments-are-most-at-risk-s101718518" target="_blank" rel="noopener noreferrer">S&amp;P Global Ratings</a> expects capital spending at the six largest U.S. hyperscalers to approach $1.5 trillion in 2027, triple the 2025 level, and expects those companies to have raised almost $600 billion of debt in 2026. <a href="https://www.morningstar.com/markets/morningstar-dbrs-strong-demand-keeps-hyperscalers-buildout-mode" target="_blank" rel="noopener noreferrer">Morningstar DBRS</a> projects another $220 billion to $300 billion of hyperscaler bonds in 2027. <a href="https://www.janushenderson.com/en-us/investor/article/how-does-the-ai-capex-cycle-pay-for-itself/" target="_blank" rel="noopener noreferrer">Janus Henderson</a> models roughly $2.5 trillion of annual AI revenue by 2030 to earn a 15% return on the capital going in, assuming 30% operating margins. <a href="https://www.pimco.com/us/en/insights/the-credit-market-lens-in-a-slower-ai-buildout-who-captures-the-scarcity-premium" target="_blank" rel="noopener noreferrer">PIMCO</a> notes that diversified hyperscalers can absorb delays, while leveraged infrastructure providers face more risk if contracts are not renewed or chip values fall faster than expected. We want to separate the companies paying from cash from those relying on debt, and watch credit spreads for early signs of strain.</p>
+                    <p><strong>Unpriced political outcomes.</strong> In <a href="#ep-oscr">Oscar Health</a> and <a href="#ep-pltr">Palantir</a> we expected investors to price the midterm outcome before the November 3 vote. Late in October, <a href="https://www.man.com/insights/views-from-the-floor-2026-27-Oct" target="_blank" rel="noopener noreferrer">Man Group</a> noted that options markets were treating the midterms as a largely ordinary event. Democrats ended up winning both chambers (<a href="https://www.man.com/insights/views-from-the-floor-2026-4-Nov" target="_blank" rel="noopener noreferrer">Man Group</a>), and <a href="https://www.bny.com/assets/investments/imemea/articles/pdf/US-Midterms-2026-Key-Policy-and-Market-Considerations.pdf" target="_blank" rel="noopener noreferrer">BNY’s policy analysis</a> points to debt-ceiling and spending fights in 2027 in which Democrats could seek concessions such as extending health-insurance subsidies, while tariffs and executive actions would be hard to unwind quickly. Next time we will not treat an election date as a reason to own a stock by itself. We want a budget that has been enacted, a rule that has been signed, or a company revising its guidance.</p>
+
+                    <h3>Closing note</h3>
+                    <p>One habit we can change right away is to keep watching a name after we sell it. We followed our plan on the way out of <a href="#ep-nbis">Nebius</a>, and then did not keep checking whether the reason for the sale was still true. In 2027, an exit will come with a list of what would make us wrong about it and a date to check.</p>
+                    <p>We are preparing for any scenario in 2027 and will continue to adapt as conditions change. 2026 was a challenging year for stock picking, with two corrections: a spring selloff that pushed the Dow and Nasdaq into correction as the Iran war sent oil as high as $119 a barrel at times (<a href="https://www.wsj.com/finance/commodities-futures/market-dive-points-to-wall-streets-growing-alarm-over-iran-war-f16d7f98" target="_blank" rel="noopener noreferrer">WSJ</a>, <a href="https://www.latimes.com/business/story/2026-04-07/when-stock-markets-are-rattled-by-war-it-usually-pays-to-be-patient" target="_blank" rel="noopener noreferrer">Los Angeles Times</a>), and the fall correction that has the S&amp;P 500 10.8% below its October record. We are proud of how we adapted and rotated into the right themes to block out the noise.</p>
+                    <p class="signature">The Partners at Old Logan Capital</p>
                 </div>
             </div>
         </section>
@@ -1266,111 +1236,23 @@
                 </div>
 
                 <div class="appendix-sub" id="returns">
-                    <h3>B. Individual Trade Percentages &amp; Quarterly Reconciliation</h3>
-                    <p class="wide-p">Each percentage below is the realized gain on that trade divided by what the trade cost, rounded half up to the nearest hundredth, marked by the quarter the sale closed. The percentages do not add, and they are not a return on the account. The dollars under each quarter do add, and the four quarters plus Definium stock tie to $20,986.17.</p>
-                    <p class="wide-p">Nebius, the June Planet Labs sale, and Definium were bought earlier, so their gains include movement from before 2026 and are marked in the quarter we sold. Riskified is held into 2027 and is excluded from these figures.</p>
-
-                    <figure class="qchart">
-                        <div class="qgroup">
-                            <div class="qhead">
-                                <span class="kicker">Q1 (January 1 to March 31)</span>
-                                <span class="qdollars num">+$2,307.93</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Nebius</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:9.27%"></i></span>
-                                <span class="qpct num">+20.35%</span>
-                            </div>
-                        </div>
-
-                        <div class="qgroup">
-                            <div class="qhead">
-                                <span class="kicker">Q2 (April 1 to June 30)</span>
-                                <span class="qdollars num">+$3,229.11</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Planet Labs, June sale</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:27.40%"></i></span>
-                                <span class="qpct num">+60.15%</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Amtech Systems</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar loss" style="width:10.59%"></i></span>
-                                <span class="qpct num loss-text">−23.25%</span>
-                            </div>
-                            <p class="qmath muted num">$3,637.74 + $139.72 − $548.35 = $3,229.11. Archrock’s $139.72 is in Q2 dollars; its cost is not stated, so it has no bar.</p>
-                        </div>
-
-                        <div class="qgroup">
-                            <div class="qhead">
-                                <span class="kicker">Q3 (July 1 to September 30)</span>
-                                <span class="qdollars num">+$6,255.83</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Planet Labs, July re-entry</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar loss" style="width:14.18%"></i></span>
-                                <span class="qpct num loss-text">−31.12%</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Regal Rexnord</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar loss" style="width:8.50%"></i></span>
-                                <span class="qpct num loss-text">−18.65%</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Anterix</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:43.26%"></i></span>
-                                <span class="qpct num">+94.95%</span>
-                            </div>
-                            <p class="qmath muted num">$6,635.63 + $1,267.99 − $767.63 − $880.16 = $6,255.83. The covered calls ($1,267.99) expired in Q3 and have no purchase cost to divide by.</p>
-                        </div>
-
-                        <div class="qgroup">
-                            <div class="qhead">
-                                <span class="kicker">Crosses September 30 (August 24 to October 13)</span>
-                                <span class="qdollars num">+$10,027.56</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Definium Therapeutics</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:79.06%"></i></span>
-                                <span class="qpct num">+173.54%</span>
-                            </div>
-                            <p class="qmath muted">Sold from August 24 through October 13, so the stock gain is not placed in one quarter. The $1,267.99 in call premium is in Q3 above.</p>
-                        </div>
-
-                        <div class="qgroup">
-                            <div class="qhead">
-                                <span class="kicker">Q4 (October 1 to December 31)</span>
-                                <span class="qdollars num loss-text">−$834.26</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Intel</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar gain" style="width:4.08%"></i></span>
-                                <span class="qpct num">+8.95%</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Palantir</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar loss printed" style="width:1.53%"></i></span>
-                                <span class="qpct num loss-text">−3.36%</span>
-                            </div>
-                            <div class="qrow">
-                                <span class="qname">Oscar Health</span>
-                                <span class="qtrack" aria-hidden="true"><i class="qbar loss printed" style="width:6.31%"></i></span>
-                                <span class="qpct num loss-text">−13.85%</span>
-                            </div>
-                            <p class="qmath muted num">$829.32 − $309.88 − $1,353.70 = −$834.26. Palantir and Oscar use the percentage printed in the trade note.</p>
-                        </div>
-
-                        <figcaption class="qcap">Bar length is percentage of each trade’s own cost on one scale; the longest bar is Definium (+173.54%). Partnership account, 2026.</figcaption>
-                    </figure>
-
-                    <div class="legend">
-                        <span><i class="swatch gain"></i>Recomputed gain</span>
-                        <span><i class="swatch loss"></i>Recomputed loss</span>
-                        <span><i class="swatch printed"></i>Printed in trade note (lots not itemized here)</span>
+                    <h3>B. Quarterly Reconciliation</h3>
+                    <p class="wide-p">Each trade’s percentage on cost is in the table in Appendix C. This view shows only dollars, marked by the quarter each sale closed, and ties to the net realized gain. Nebius, the June Planet Labs sale, and Definium were bought earlier, so their gains include movement from before 2026. Riskified is held into 2027 and excluded.</p>
+                    <div class="table-scroll">
+                        <table class="data">
+                            <thead><tr><th>Window</th><th>Lines closed</th><th class="r">Realized gain</th></tr></thead>
+                            <tbody>
+                                <tr><td>Q1 · Jan 1 to Mar 31</td><td>Nebius</td><td class="r num gain-text">+$2,307.93</td></tr>
+                                <tr><td>Q2 · Apr 1 to Jun 30</td><td>Planet Labs (June) +$3,637.74, Archrock +$139.72, Amtech −$548.35</td><td class="r num gain-text">+$3,229.11</td></tr>
+                                <tr><td>Q3 · Jul 1 to Sep 30</td><td>Anterix +$6,635.63, covered calls +$1,267.99, Planet Labs (July) −$767.63, Regal Rexnord −$880.16</td><td class="r num gain-text">+$6,255.83</td></tr>
+                                <tr><td>Q4 · Oct 1 to Dec 31</td><td>Intel +$829.32, Palantir −$309.88, Oscar Health −$1,353.70</td><td class="r num loss-text">−$834.26</td></tr>
+                                <tr><td><strong>Subtotal, excluding Definium stock</strong></td><td></td><td class="r num"><strong>$10,958.61</strong></td></tr>
+                                <tr><td>Definium stock</td><td>Sold in stages Aug 24 to Oct 13, so it is not placed in one quarter</td><td class="r num gain-text">+$10,027.56</td></tr>
+                                <tr><td><strong>Net realized gain</strong></td><td></td><td class="r num"><strong>$20,986.17</strong></td></tr>
+                            </tbody>
+                        </table>
                     </div>
-
-                    <p class="proof-line num">Reconciliation: $2,307.93 + $3,229.11 + $6,255.83 − $834.26 + $10,027.56 = $20,986.17</p>
-                    <p class="table-caption">The four quarters excluding Definium stock sum to $10,958.61, which is the figure with Definium removed.</p>
+                    <p class="table-caption">Check: $2,307.93 + $3,229.11 + $6,255.83 − $834.26 + $10,027.56 = $20,986.17.</p>
                 </div>
 
                 <div class="appendix-sub" id="tieout">
@@ -1500,6 +1382,7 @@
 
                     <p class="table-caption">Check on six lines, not an account return: Definium, Anterix, Planet Labs in June, Nebius, Planet Labs in July, and Amtech each state a single cost totaling $34,979.48 with combined gains of $21,292.88 ($21,292.88 ÷ $34,979.48 = 60.87%). The other six lines net to a loss of $306.71 ($21,292.88 − $306.71 = $20,986.17).</p>
 
+                    <p class="table-caption">Carried in versus opened in 2026: the three positions carried in from 2025 (Definium, the June Planet Labs sale, and Nebius) were sold for $39,139.48 in net proceeds against a basis of $23,166.25 for the shares sold, a gain of $15,973.23. Trades opened and closed in 2026 netted $5,012.94, including the July Planet Labs re-entry (−$767.63). $15,973.23 + $5,012.94 = $20,986.17.</p>
                     <h4 id="account-returns">Reported partnership account returns (as of November 20, 2026)</h4>
                     <p class="wide-p">Every benchmark below is measured to the same November 20, 2026 date as the partnership account. We do not imply a daily return history from two endpoints or compare across different dates.</p>
 
@@ -1716,9 +1599,58 @@
                     </details>
                 </div>
 
+                <div class="appendix-sub" id="sources">
+<h3>E. Sources &amp; Data Notes</h3>
+<p class="wide-p">Trade dates, prices, share counts, dividends, and fees in this review come from partnership brokerage records and are not publicly sourced. Account and benchmark returns are as of November 20, 2026. The benchmark figures are as printed in the partnership’s reporting and were not re-derived for this review; the Associated Press price-only index returns for the same date are linked below as a cross-check, and they exclude dividends. Market commentary in the 2027 section is as of the December 16, 2026 close. Third-party sources are linked for verification and are not endorsements, and links may change or move behind subscriptions.</p>
+<h4>Market backdrop as of the December 16, 2026 close</h4>
+<ol class="src">
+<li><a href="https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html" target="_blank" rel="noopener noreferrer">CNBC, “The Dow and Nasdaq have erased their 2026 gains,” December 16, 2026</a>: year-to-date index moves and the October closing high.</li>
+<li><a href="https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" target="_blank" rel="noopener noreferrer">CNBC, “Stock market news for Dec. 16, 2026”</a>: S&amp;P 500 up 1.9%, Nasdaq up 0.9%, and Dow down 0.3% year to date.</li>
+<li><a href="https://historyofmarket.com/sp500/all-time-high/" target="_blank" rel="noopener noreferrer">History of Market, S&amp;P 500 all-time highs</a>: record close of 7,818.93 on October 6, 2026.</li>
+<li><a href="https://flashfinanceusa.com/stock-market-corrections/" target="_blank" rel="noopener noreferrer">Flash Finance USA, stock market corrections</a> and <a href="https://flashfinanceusa.com/index/russell-2000/" target="_blank" rel="noopener noreferrer">Russell 2000 page</a>: drawdowns from record closes for the S&amp;P 500, Dow, Nasdaq Composite, and Russell 2000.</li>
+<li><a href="https://movingaveragealerts.com/below-200-day/" target="_blank" rel="noopener noreferrer">Moving Average Alerts, ETFs below their 200-day average</a> and <a href="https://techanalyzer.pro/en/stocks/etf" target="_blank" rel="noopener noreferrer">TechAnalyzer ETF screen</a>: sector ETF positions against 200-day moving averages. Two providers differ on dividend adjustment, so Real Estate sits very close to the line.</li>
+<li><a href="https://institutional.fidelity.com/advisors/insights/spotlights/equity-sector-performance-outlook/consumer-staples-sector" target="_blank" rel="noopener noreferrer">Fidelity Investments, Consumer Staples sector outlook</a> and <a href="https://www.fidelity.com.sg/articles/analysis-and-research/2026-11-06-ais-reality-check-our-research-teams-view-on-technology-volatility-1794192784073" target="_blank" rel="noopener noreferrer">Fidelity, “AI’s reality check”</a>: defensive rotation and flows out of AI-related stocks.</li>
+<li><a href="https://www.barchart.com/story/news/8943113/how-major-us-stock-indexes-fared-friday-11-20-2026" target="_blank" rel="noopener noreferrer">Associated Press via Barchart, “How major US stock indexes fared Friday, 11/20/2026”</a>: price-only index returns for the same date, as a cross-check on the benchmark figures in the summary.</li>
+</ol>
+<h4>Federal Reserve, inflation, and the Iran war</h4>
+<ol class="src">
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" target="_blank" rel="noopener noreferrer">Federal Reserve, Summary of Economic Projections, December 9, 2026</a> and <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm" target="_blank" rel="noopener noreferrer">FOMC statement</a>.</li>
+<li><a href="https://www.investing.com/news/economy-news/fed-policymakers-see-two-more-rate-hikes-in-2027-forecasts-show-5077190" target="_blank" rel="noopener noreferrer">Reuters via Investing.com, “Fed policymakers see two more rate hikes in 2027”</a> and <a href="https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/" target="_blank" rel="noopener noreferrer">investingLive, FOMC dot plot and projections</a>: vote counts behind the median projection.</li>
+<li><a href="https://www.usbank.com/investing/financial-perspectives/market-news/federal-reserve-interest-rate.html" target="_blank" rel="noopener noreferrer">U.S. Bank, Federal Reserve interest rate outlook</a>: PCE inflation readings.</li>
+<li><a href="https://www.federatedhermes.com/insights/is-the-oil-price-spike-running-out-of-gas" target="_blank" rel="noopener noreferrer">Federated Hermes, “Is the oil price spike running out of gas?”</a> and <a href="https://www.inc.com/phil-rosen/oil-prices-stock-market-outlook-inflation-investors/91451868" target="_blank" rel="noopener noreferrer">Inc., oil prices and the stock market outlook, December 16, 2026</a>: the war, Hormuz shipping, and oil prices.</li>
+<li><a href="https://www.latimes.com/business/story/2026-04-07/when-stock-markets-are-rattled-by-war-it-usually-pays-to-be-patient" target="_blank" rel="noopener noreferrer">Los Angeles Times (AP), April 7, 2026</a> and <a href="https://www.wsj.com/finance/commodities-futures/market-dive-points-to-wall-streets-growing-alarm-over-iran-war-f16d7f98" target="_blank" rel="noopener noreferrer">The Wall Street Journal, March 27, 2026</a>: the spring selloff and oil prices.</li>
+</ol>
+<h4>Cybersecurity and post-quantum cryptography</h4>
+<ol class="src">
+<li><a href="https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-ai-winners-hacks-105203875.html" target="_blank" rel="noopener noreferrer">Bloomberg via Yahoo Finance, cybersecurity stocks as AI winners</a> and <a href="https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html" target="_blank" rel="noopener noreferrer">CNBC, December 4, 2026</a>: cybersecurity ETF performance against semiconductors.</li>
+<li><a href="https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html" target="_blank" rel="noopener noreferrer">CNBC, December 11, 2026</a> and <a href="https://www.cnbc.com/2026/12/09/ai-hacking-encryption-cybersecurity-stocks.html" target="_blank" rel="noopener noreferrer">CNBC, December 9, 2026</a>: December leaders, valuations, and analyst views on security spending.</li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">National Security Agency press release, December 2, 2026</a> and <a href="https://www.nsa.gov/cybersecurity/post-quantum-cryptography-resource-hub/" target="_blank" rel="noopener noreferrer">NSA Post-Quantum Cryptography Resource Hub</a>: the advisory and the 2027 requirement for new national security systems.</li>
+<li><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener noreferrer">CISA, NSA, and ONCD joint statement</a>: no immediate and widespread threat to national security systems or critical infrastructure.</li>
+<li><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener noreferrer">Cryptography Incident Review Group, Statement 1</a>: independent review of the published attack.</li>
+<li><a href="https://www.ionq.com/blog/ai-quantum-and-the-changing-landscape-of-cryptographic-security" target="_blank" rel="noopener noreferrer">IonQ, “AI, quantum, and the changing landscape of cryptographic security”</a>: the November rumor and the absence of published evidence that RSA-2048 was broken.</li>
+<li><a href="https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption" target="_blank" rel="noopener noreferrer">Decrypt, “Your coins are fine,” citing the Financial Times</a>: the AI disclosures did not break RSA-2048.</li>
+<li><a href="https://www.reuters.com/5f374b32b07b/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/" target="_blank" rel="noopener noreferrer">Reuters, December 4, 2026</a> and <a href="https://www.techtimes.com/articles/332239/20261205/post-quantum-encryption-ionq-jumps-20-bitcoin-sinks-11-nsa-warns-then-sees-no-immediate-threat.htm" target="_blank" rel="noopener noreferrer">Tech Times, December 5, 2026</a>: IonQ and Bitcoin moves.</li>
+<li><a href="https://www.fool.com/coverage/market-movers/2026/12/04/why-quantinuum-stock-surged-65-this-week/" target="_blank" rel="noopener noreferrer">The Motley Fool, “Why Quantinuum stock surged 65% this week”</a>.</li>
+</ol>
+<h4>Other themes in the outlook</h4>
+<ol class="src">
+<li><a href="https://www.automate.org/robotics/news/north-american-robot-orders-increase-24-8-in-third-quarter-of-2026" target="_blank" rel="noopener noreferrer">Association for Advancing Automation, Q3 2026 North American robot orders</a>.</li>
+<li><a href="https://www.urbanscience.com/resources/q3-2026-us-ev-sales-report-hybrids-sustain-electrified-share/" target="_blank" rel="noopener noreferrer">Urban Science, Q3 2026 U.S. EV sales report</a>.</li>
+<li><a href="https://www.spglobal.com/ratings/en/regulatory/article/outlook-2027-will-ai-returns-catch-up-with-hyperscalers-investments-and-which-segments-are-most-at-risk-s101718518" target="_blank" rel="noopener noreferrer">S&amp;P Global Ratings, “Outlook 2027: Will AI returns catch up with hyperscalers’ investments?”</a>.</li>
+<li><a href="https://www.morningstar.com/markets/morningstar-dbrs-strong-demand-keeps-hyperscalers-buildout-mode" target="_blank" rel="noopener noreferrer">Morningstar DBRS, hyperscaler build-out</a>.</li>
+<li><a href="https://www.janushenderson.com/en-us/investor/article/how-does-the-ai-capex-cycle-pay-for-itself/" target="_blank" rel="noopener noreferrer">Janus Henderson, “How does the AI capex cycle pay for itself?”</a>.</li>
+<li><a href="https://www.pimco.com/us/en/insights/the-credit-market-lens-in-a-slower-ai-buildout-who-captures-the-scarcity-premium" target="_blank" rel="noopener noreferrer">PIMCO, “The credit market lens in a slower AI build-out”</a>.</li>
+<li><a href="https://www.man.com/insights/views-from-the-floor-2026-27-Oct" target="_blank" rel="noopener noreferrer">Man Group, Views from the Floor, October 27, 2026</a> and <a href="https://www.man.com/insights/views-from-the-floor-2026-4-Nov" target="_blank" rel="noopener noreferrer">November 4, 2026</a>.</li>
+<li><a href="https://www.bny.com/assets/investments/imemea/articles/pdf/US-Midterms-2026-Key-Policy-and-Market-Considerations.pdf" target="_blank" rel="noopener noreferrer">BNY, “U.S. Midterms 2026: key policy and market considerations”</a>.</li>
+<li><a href="https://stallionasset.com/blog/why-do-we-need-to-find-the-best-stocks-in-a-bear-market" target="_blank" rel="noopener noreferrer">Stallion Asset, “Why do we need to find the best stocks in a bear market”</a>: an asset manager’s own study of six declines in Indian equities. It is not an independent or U.S. study.</li>
+<li><a href="https://www.riskified.com/chargeback-guarantee/" target="_blank" rel="noopener noreferrer">Riskified, chargeback guarantee</a>.</li>
+</ol>
+</div>
+
                 <footer class="colophon">
                     <p><strong>Old Logan Capital, Partnership Account, 2026 Year-End Review.</strong></p>
                     <p>All figures are unaudited and prepared from partnership brokerage activity. The individual account is excluded from every figure on this page. Realized gains ($20,986.17) reflect closed trades from purchase through exit, including dividends and recorded trading fees, and are distinct from reported partnership account returns and individual trade percentages. Riskified is held into 2027 and is excluded from realized results. Reported account and benchmark returns are as of November 20, 2026, the latest reported date. This review is for informational purposes only and is not a tax return, Form 1099-B, net asset value statement, performance composite, or an offer to sell an interest.</p>
+                    <p>Market commentary in the 2027 section is as of the December 16, 2026 close. Sources are listed in <a href="#sources">Appendix E</a>.</p>
                 </footer>
             </div>
         </section>
